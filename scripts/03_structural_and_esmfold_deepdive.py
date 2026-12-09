@@ -35,10 +35,10 @@ def fetch(url, p=None, data=None, headers=None, timeout=120):
             if att == 2: raise ex
             import time; time.sleep(2.0)
 
-def parse_pdb(txt, chain=None):
+def parse_pdb(txt, chain=None, include_het=()):
     res = {}
     for ln in txt.splitlines():
-        if ln.startswith("ATOM  "):
+        if ln.startswith("ATOM  ") or (ln.startswith("HETATM") and ln[17:20].strip() in include_het):
             ch = ln[21]
             if chain and ch != chain: continue
             r = int(ln[22:26]); an = ln[12:16].strip()
@@ -97,7 +97,7 @@ print("=== 1. LOBE-BY-LOBE SUPERPOSITION, BSA & CRYSTAL CLASH AUDIT ===", flush=
 t1 = parse_pdb((TD / "AF-Q15569.pdb").read_text())
 t2 = parse_pdb((TD / "AF-Q96S53.pdb").read_text())
 hvk_a = parse_pdb((TD / "5HVK.pdb").read_text(), chain="A")
-hvk_b = parse_pdb((TD / "5HVK.pdb").read_text(), chain="B")
+hvk_b = parse_pdb((TD / "5HVK.pdb").read_text(), chain="B", include_het=("SEP",))
 
 def nw_align(s1, s2):
     n, m = len(s1), len(s2)

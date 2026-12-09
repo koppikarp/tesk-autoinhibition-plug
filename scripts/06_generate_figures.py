@@ -422,7 +422,7 @@ axC.set_title("C. Proposed Mechanistic Model: Two-Tier Substrate-Cleft Autoinhib
 states = [
     (2, 31, "STATE 1: AUTOINHIBITED\n(Basal Resting)", "#FFF3E0", C_ORANGE,
      ["• VNPFSxR[E/Q]DL plug occupies\n  the Cofilin-binding cleft",
-      "• BSA 832–900 A^2; occludes\n  30 Cofilin-1 residues",
+      "• BSA 832–900 A^2; occludes\n  31 Cofilin-1 residues",
       "• K414/D396 contacts HRDLTSK\n  Asp176/Lys179 catalytic loop",
       "• F416/L395 contacts P-loop;\n  Cofilin docking blocked"]),
     (35.5, 64.5, "STATE 2: 14-3-3beta SWITCHED\n(pSer437 / pSer456)", "#E8F5E9", C_TEAL,

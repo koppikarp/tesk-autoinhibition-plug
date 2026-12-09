@@ -12,7 +12,7 @@ def draw(fig):
     states = [
         (0.0, 29.8, "1. Basal Autoinhibited State", PAL["red_lt"], [
             r"$\bullet$ VNPFSxR[E/Q]DL sits in cleft",
-            r"$\bullet$ BSA: 832–900 $\mathrm{\AA}^2$ (30 Cofilin res)",
+            r"$\bullet$ BSA: 832–900 $\mathrm{\AA}^2$ (31 Cofilin res)",
             r"$\bullet$ K414/D396 locks HRDLTSK loop",
             r"$\bullet$ Conserved $>550$ Myr in chordates",
         ]),

@@ -25,7 +25,7 @@ def draw(fig):
         (69.8, 100.0, "3. Constitutively Hyperactive", PAL["red_lt"], [
             r"$\bullet$ Toshima $\Delta$C deletes plug (~10$\times$ active)",
             r"$\bullet$ TCGA truncs: N370Tfs*6, R377*, H353fs",
-            r"$\bullet$ Relieves 30-res Cofilin-1 steric clash",
+            r"$\bullet$ Relieves 31-res Cofilin-1 steric clash",
             r"$\bullet$ Substrate cleft permanently exposed",
         ]),
     ]

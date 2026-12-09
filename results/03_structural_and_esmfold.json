@@ -161,11 +161,16 @@
   },
   "clobe_5hvk_rmsd": 1.82,
   "cofilin_min_dist": 0.36,
+  "cofilin_sep3_min_dist": 0.67,
   "anp_mg_min_dist": 3.84,
   "cofilin_clashed_residues": [
     [
       2,
       "ALA"
+    ],
+    [
+      3,
+      "SEP"
     ],
     [
       4,
