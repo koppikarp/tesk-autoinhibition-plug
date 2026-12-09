@@ -62,7 +62,7 @@ def draw(fig):
     ax.annotate("Plug", xy=(408, 0.86), xytext=(408, 0.56),
                 ha="center", va="bottom", fontsize=6.4, color=PAL["red"], fontweight="bold",
                 arrowprops=dict(arrowstyle="->", color=PAL["red"], lw=0.7))
-    ax.annotate(r"$\Delta$C (~10$\times$)", xy=(335, 1.02), xytext=(255, 1.50),
+    ax.annotate(r"$\Delta$C (~10$\times$)", xy=(345, 1.03), xytext=(345, 1.35),
                 ha="center", va="center", fontsize=6.4, color=PAL["red"], fontweight="bold",
                 arrowprops=dict(arrowstyle="->", color=PAL["red"], lw=0.7))
     ax.annotate("pSer456", xy=(457, 1.14), xytext=(530, 1.40),
