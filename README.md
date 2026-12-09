@@ -1,6 +1,6 @@
 # Human *TESK1* and *TESK2* C-Terminal Pseudosubstrate Autoinhibitory Plug
 
-Self-contained code, metazoan ortholog alignments, AlphaFold DB / PDB / zero-MSA ESMFold structural models, OpenMM MM-GBSA energetics, 4.5 µs explicit-solvent AMBER Biowulf GPU MD summary datasets and scripts, gnomAD v4 / Ensembl VEP / TCGA / GTEx datasets, editable Fignimble vector figures, Twitter explainer assets, and compiled preprint for:
+Self-contained code, metazoan ortholog alignments, AlphaFold DB / PDB / zero-MSA ESMFold structural models, OpenMM MM-GBSA energetics, 4.5 µs explicit-solvent AMBER Biowulf GPU MD summary datasets and scripts, gnomAD v4 / Ensembl VEP / TCGA / GTEx datasets, editable Fignimble vector figures, and compiled preprint for:
 
 > **A Conserved >550-Myr C-Terminal Pseudosubstrate Plug Autoinhibits Human *TESK1* and *TESK2* Upstream of the 14-3-3$\beta$ Switch**  
 > Pratik Koppikar (University of Cambridge)
@@ -25,15 +25,12 @@ tesk-autoinhibition-plug/
 │   ├── tesk_autoinhibition_preprint.pdf      # Compiled vector preprint PDF
 │   ├── tesk_autoinhibition_supplement.tex    # Supplementary Information LaTeX source
 │   ├── tesk_autoinhibition_supplement.pdf    # Compiled Supplementary Information PDF (Tables S1-S6c)
-│   └── figures/                              # Fignimble vector figures & Twitter generator scripts
+│   └── figures/                              # Fignimble vector figures
 │       ├── style.py                          # Okabe-Ito + Deep Red styling & relative paths
 │       ├── fig1.py ... fig5.py               # Main Figures 1-5 (177.8 mm double-column layout)
 │       ├── panels/                           # Modular Matplotlib panels
 │       ├── rendered/                         # Exported vector PDFs
-│       ├── build_all.sh                      # Preflight checks + PDF/PNG figure export
-│       ├── make_twitter_gif.py               # Animated opening GIF generator
-│       └── make_twitter_figures.py           # Simplified Twitter PNG figure generator
-├── twitter/                                  # Opening GIF, simplified Twitter figures, and thread text
+│       └── build_all.sh                      # Preflight checks + PDF/PNG figure export
 ├── scripts/                                  # Reproducible analysis scripts (01-07)
 ├── results/                                  # Verified JSON outputs (01-06, including 4.5 us MD summary)
 ├── data/                                     # Cached UniProt, AFDB, PDB, ESMFold, gnomAD, VEP, TCGA, GTEx data
