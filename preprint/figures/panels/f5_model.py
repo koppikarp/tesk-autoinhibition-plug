@@ -1,5 +1,5 @@
 """Figure 5, Panel B: Paralog-differentiated two-tier autoinhibition model."""
-from matplotlib.patches import FancyBboxPatch
+from matplotlib.patches import Rectangle
 from style import PAL
 
 
@@ -31,10 +31,10 @@ def draw(fig):
     ]
 
     for x0, x1, hdr, hdr_fc, bullets in states:
-        ax.add_patch(FancyBboxPatch((x0, 2.5), x1 - x0, 33.5, boxstyle="round,pad=0,rounding_size=0.8",
-                                    facecolor=PAL["white"], edgecolor=PAL["ink"], linewidth=0.85, zorder=1))
-        ax.add_patch(FancyBboxPatch((x0, 29.0), x1 - x0, 7.0, boxstyle="round,pad=0,rounding_size=0.8",
-                                    facecolor=hdr_fc, edgecolor=PAL["ink"], linewidth=0.85, zorder=2))
+        ax.add_patch(Rectangle((x0, 2.5), x1 - x0, 33.5,
+                               facecolor=PAL["white"], edgecolor=PAL["ink"], linewidth=0.85, zorder=1))
+        ax.add_patch(Rectangle((x0, 29.0), x1 - x0, 7.0,
+                               facecolor=hdr_fc, edgecolor=PAL["ink"], linewidth=0.85, zorder=2))
         ax.text((x0 + x1) / 2, 32.5, hdr, ha="center", va="center", fontsize=7.2, fontweight="bold", color=PAL["ink"], zorder=3)
         for bi, line in enumerate(bullets):
             ax.text(x0 + 1.3, 24.5 - bi * 5.6, line, ha="left", va="center", fontsize=6.2, color=PAL["ink"], zorder=3)
