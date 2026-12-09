@@ -14,7 +14,7 @@ def draw(fig):
         ("M. musculus TESK1 (O70146)", "376-TRVNPFSLREDLRGGKIKLLDTPC", "pSer439", PAL["white"]),
         ("G. gallus TESK1 (R4GJB8)", "412-PRVNPFSQREDLKGGKIKLFDIPS", "Conserved", PAL["white"]),
         ("H. sapiens TESK2 (Q96S53)", "397-PKVNPFSARQDLMGGKIKFFDLPS", "pSer456", PAL["red_lt"]),
-        ("X. tropicalis TESK2 (Q0V9Q5)", "355-RKVNPFSAREDLKGRIKFFDMPSK", "Conserved", PAL["white"]),
+        ("X. tropicalis TESK2 (Q0V9Q5)", "355-RKVNPFSAREDLKG-RIKFFDMPS", "Conserved", PAL["white"]),
         ("D. rerio TESK2 (A2VCY1)", "408-PKVNPFSAREDLKGGKIKFYDMPS", "Conserved", PAL["white"]),
         ("B. lanceolatum (A0A8J9YXQ4)", "426-SRVNPFSTIEHLKGGRTKLLDNPS", "Absent (>550 Myr)", PAL["orange_lt"]),
     ]
