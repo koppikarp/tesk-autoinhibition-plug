@@ -140,14 +140,14 @@ axC.legend(loc="upper right", frameon=False)
 axD = fig.add_subplot(gs[1, 1])
 axD.axis("off")
 aln_rows = [
-    ("Human TESK1 (Q15569)", "376-TPVNPFSLREDLRGGKIKLLDTPS-399", "pSer437 (ARRCRSLPSSPEL)"),
-    ("Rat TESK1   (Q63572)", "376-TPVNPFSLREDLRGGKIKLLDTPS-399", "pSer439 (VRRCRSLPSSPEL)"),
-    ("Mouse TESK1 (O70146)", "376-TPVNPFSLREDLRGGKIKLLDTPS-399", "pSer439 (VRRCRSLPSSPEL)"),
-    ("Chicken TESK1",        "    TPVNPFSLREDLRGGKIKLLDTPS",     "Conserved"),
-    ("Human TESK2 (Q96S53)", "397-TPVNPFSARQDLMGGKIKFFDLPS-420", "pSer456 (IRRWRSLPGSPEF)"),
-    ("Frog TESK2",           "    TPVNPFSARQDLMGGKIKFFDLPS",     "Conserved"),
-    ("Zebrafish TESK2",      "    TPVNPFSARQDLKGGKIKFFDLPS",     "Conserved"),
-    ("Lancelet (A0A8J9YXQ4)","348-TAVNPFSTIEHLKGGRTKLLDNPS-371", "Absent (>550 Myr)"),
+    ("Human TESK1 (Q15569)", "376-TRVNPFSLREDLRGGKIKLLDTPS-399", "pSer437 (ARRCRSLPSSPEL)"),
+    ("Rat TESK1   (Q63572)", "376-TRVNPFSLREDLRGGKIKLLDTPC-399", "pSer439 (VRRCRSLPSSPEL)"),
+    ("Mouse TESK1 (O70146)", "376-TRVNPFSLREDLRGGKIKLLDTPC-399", "pSer439 (VRRCRSLPSSPEL)"),
+    ("Chicken TESK1 (R4GJB8)", "412-PRVNPFSQREDLKGGKIKLFDIPS-435", "Conserved"),
+    ("Human TESK2 (Q96S53)", "397-PKVNPFSARQDLMGGKIKFFDLPS-420", "pSer456 (IRRWRSLPGSPEF)"),
+    ("Frog TESK2 (Q0V9Q5)",   "355-RKVNPFSAREDLKGRIKFFDMPSK-378", "Conserved"),
+    ("Zebrafish TESK2 (A2VCY1)","408-PKVNPFSAREDLKGGKIKFYDMPS-431", "Conserved"),
+    ("Lancelet (A0A8J9YXQ4)","426-SRVNPFSTIEHLKGGRTKLLDNPS-449", "Absent (>550 Myr)"),
 ]
 axD.set_title("D. Orthologous Plug & 14-3-3 Equivalence Across Chordates", loc="left")
 y0 = 0.88
@@ -376,7 +376,7 @@ labels_m = [f"TESK2 {m['label'].split()[0]}" for m in t2_muts] + [f"TESK1 {m['la
 vals_m = [m["ddG"] for m in t2_muts] + [m["ddG"] for m in t1_muts]
 cols_m = []
 for lbl, v in zip(labels_m, vals_m):
-    if "T397A" in lbl or "T376A" in lbl or "A404V" in lbl or "V378I" in lbl: cols_m.append(C_GRAY)
+    if "P397A" in lbl or "T376A" in lbl or "A404V" in lbl or "V378I" in lbl: cols_m.append(C_GRAY)
     elif "S403D" in lbl or "S382D" in lbl: cols_m.append(C_TEAL)
     else: cols_m.append(C_ORANGE if v > 2 else C_SKY)
 ym = np.arange(len(labels_m))

@@ -64,7 +64,7 @@ Across **2,924** UniProt metazoan orthologs, the `V[NS]P[FY]` plug + `14-3-3` tw
 | **`LIMK2`** | 1,039 | 0 (0.0%) | 0 (0.0%) | **0 (0.0%)** |
 | **`INV_TESK`** *(incl. cephalochordates)* | 67 | 8 (11.9%) | 1 (1.5%) | **0 (0.0%)** |
 
-- **>550-Myr Ancestral Origin Before `14-3-3` Capture:** Lancelet (*Branchiostoma lanceolatum*, `A0A8J9YXQ4`, `664 aa`) preserves both the TESK-diagnostic catalytic motif (`HRDLTSK`) and an intact plug (`348–371`: `TAVNPFSTIEHLKGGRTKLLDNPS`), while **lacking the `14-3-3` binding motif**. Thus, cis-autoinhibition preceded `14-3-3`-mediated regulatory switching.
+- **>550-Myr Ancestral Origin Before `14-3-3` Capture:** Lancelet (*Branchiostoma lanceolatum*, `A0A8J9YXQ4`, `664 aa`) preserves both the TESK-diagnostic catalytic motif (`HRDLTSK`) and an intact plug (`428–446` core `VNPFSTIEHLKGGRTKLLD`, extended `426–449` `SRVNPFSTIEHLKGGRTKLLDNPS`), while **lacking the `14-3-3` binding motif**. Thus, cis-autoinhibition preceded `14-3-3`-mediated regulatory switching.
 - **100-Vertebrate Neutral-Rate Control:** In `TESK1`, the 19-aa plug (`378–396`) matches the folded kinase core (`nm_AA = 0.789, fish_AA = 0.796`, low neutral synonymous conservation `4D_nm = 0.353`) while standing sharply above flanking disordered `Linker` (`320–375`: `nm_AA = 0.387, fish_AA = 0.258`), `Spacer` (`397–432`: `nm_AA = 0.394`), and `ProTail` (`446–626`: `nm_AA = 0.413, fish_AA = 0.299`). In `TESK2`, the plug (`399–417`) likewise shows **`nm_AA = 0.834, fish_AA = 0.769`** vs `Linker` (`0.618`/`0.565`), `Spacer` (`0.540`/`0.450`), and `ProTail` (`0.445`/`0.423`).
 - **SDR Co-Evolution Audit (Honest Dual Result):** Across `247` aligned `TESK`-vs-`LIMK` kinase-core positions, Specificity-Determining Residues (`f_t >= 0.85`, `f_l >= 0.80`, cross-family `<= 0.10`, `JSD >= 0.732`) are **not globally enriched** within `5.0 Å` of the plug (`4/39 = 10.3%` near plug vs `41/208 = 19.7%` elsewhere; `OR = 0.466`, two-sided Fisher `p = 0.183`). This occurs because the primary hydrophobic/acidic Cofilin docking pocket (`Asp259/258`, `Pro221/220`, `Leu229/228`, `Asp176`) is shared with `LIMK1/2`. Nevertheless, **four 100%-switched SDR anchors (`JSD = 0.953–1.000`) make direct `2.61–4.12 Å` contacts with the plug**:
   1. `TESK1 Lys179` / `TESK2 Lys180` (`K=100%` vs `LIMK His=97.9%`, `JSD = 1.000`, `2.61 Å` salt bridge to `TESK1 Asp396.OD1`).
@@ -82,7 +82,7 @@ Across **2,924** UniProt metazoan orthologs, the `V[NS]P[FY]` plug + `14-3-3` tw
   - `TESK1 Asn379.ND2–Asp259.OD1 = 2.75 Å` / `TESK2 Asn400.ND2–Asp258.OD1 = 2.78 Å`.
   - `TESK1 Arg384.NH1–Leu229.O = 2.73 Å` / `TESK2 Arg405.NH1–Leu228.O = 2.71 Å`.
   - `TESK1 Phe381.CE1–Pro221.O = 3.23 Å` / `TESK2 Phe402.CE1–Pro220.O = 3.20 Å`.
-- **Shrake–Rupley Buried Surface Area & `5HVK` Cofilin-1 Clash:** Complex formation buries **`900.4 Å²` BSA (`1,800.9 Å²` total)** in `TESK1` and **`831.8 Å²` BSA (`1,663.6 Å²` total)** in `TESK2`. Rigid alignment onto the experimental `LIMK1–Cofilin-1` complex (`5HVK`, `1.82 Å` C-lobe RMSD) demonstrates direct steric occlusion of **`30` Cofilin-1 residues (`< 2.5 Å`, min `0.36 Å`)**—spanning `Gly4–Val5`, the `α3`/`α4` Cofilin docking helix (`Phe101–Ile124`), and active-site loop `Asp79–Tyr82`—while sitting adjacent to `5HVK ANP+Mg` (`3.84 Å`).
+- **Shrake–Rupley Buried Surface Area & `5HVK` Cofilin-1 Clash:** Complex formation buries **`900.4 Å²` BSA (`1,800.9 Å²` total)** in `TESK1` and **`831.8 Å²` BSA (`1,663.6 Å²` total)** in `TESK2`. Rigid alignment onto the experimental `LIMK1–Cofilin-1` complex (`5HVK`, `1.82 Å` C-lobe RMSD) demonstrates direct steric occlusion of **`30` Cofilin-1 residues (`< 2.5 Å`, min `0.36 Å`)**—spanning `Gly4–Val5`, the `α5` Cofilin docking helix (`Leu111–Ile124`), and adjacent `Asp79–Tyr82` / `Phe101–Pro110` segments—while sitting adjacent to `5HVK ANP+Mg` (`3.84 Å`).
 - **Zero-MSA Single-Sequence `ESMFold` Benchmarking:**
 
 | Construct (Natural Linker Kept Unless Noted) | C-Lobe RMSD vs AFDB (Å) | Mean Plug Cα Dist (Å) | Min Plug Cα Dist (Å) | Contacts (`< 4.0 Å`) | Outcome |
@@ -141,7 +141,7 @@ Using `OpenMM` (`AMBER ff14SB + GBn2` implicit solvent, `1.2 nm` nonbonded cutof
 | **`Triple NFR→AAA`** | **-44.54** | **+16.38** | **`Triple NFR→AAA`** | **-42.83** | **+18.56** | **Complete plug release** |
 | **`S403D`** (phosphomimetic) | -62.42 | -1.50 | **`S382D`** (phosphomimetic) | -59.68 | +1.71 | Weak static effect alone |
 | **`A404V`** (`gnomAD AC=10`) | -63.44 | -2.52 | **`V378I`** (`gnomAD AC=1`) | -62.05 | -0.67 | Benign population control |
-| **`T397A`** (flank) | -62.73 | -1.81 | **`T376A`** (flank) | -61.45 | -0.06 | Inert flanking control |
+| **`P397A`** (flank) | -62.73 | -1.81 | **`T376A`** (flank) | -61.45 | -0.06 | Inert flanking control |
 
 Two **external compute suites** were generated, and the explicit-solvent GPU MD suite has now completed on NIH Biowulf (`4.5 µs` aggregate simulation time across `6` systems × `3` replicates × `250 ns` = `18` trajectories, [`06_biowulf_md_analysis.json`](file:///Users/pratik/Development/Sequencing/human_mechanism_hunt/tesk_autoinhibition_deepdive/results/06_biowulf_md_analysis.json)):
 1. **Completed 4.5 µs Explicit-Solvent AMBER GPU MD (`ff14SB + TIP3P`, `0.15 M NaCl`, `310 K`, `4 fs` HMR; `50–250 ns` equilibrated window):**

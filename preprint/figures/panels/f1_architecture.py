@@ -32,8 +32,8 @@ def draw(fig):
             (465, 571, "Pro-rich", PAL["blue_lt"]),
         ]),
         ("Lancelet TESK2 (A0A8J9YXQ4, >550 Myr)", 664, [
-            (45, 309, "Kinase", PAL["blue"]),
-            (348, 371, "", PAL["red"]),
+            (53, 317, "Kinase", PAL["blue"]),
+            (428, 446, "", PAL["red"]),
         ]),
         ("Human LIMK1 (P53667, 647 aa, negative control)", 647, [
             (20, 140, "LIM1/2", PAL["purple_lt"]),
@@ -68,7 +68,7 @@ def draw(fig):
     ax.annotate("pSer456", xy=(457, 1.14), xytext=(530, 1.40),
                 ha="center", fontsize=6.2, color=PAL["ink"],
                 arrowprops=dict(arrowstyle="->", color=PAL["green"], lw=0.7))
-    ax.text(360, 2.34, "Plug (no 14-3-3 motif)", ha="left", va="center", fontsize=6.3, style="italic", color=PAL["ink"])
+    ax.text(437, 2.34, "Plug (no 14-3-3 motif)", ha="center", va="center", fontsize=6.3, style="italic", color=PAL["ink"])
 
     ax.set_xlabel("Amino acid position", fontsize=7.5)
     ax.set_title("Domain architecture & autoinhibitory plug", fontsize=8.0, fontweight="bold", pad=5)

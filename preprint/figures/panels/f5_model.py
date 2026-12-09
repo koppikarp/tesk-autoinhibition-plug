@@ -12,7 +12,7 @@ def draw(fig):
     states = [
         (0.0, 30.2, "1. TESK2: Tight Bipartite Lock", PAL["blue_lt"], [
             r"$\bullet$ Both halves stay locked (92.9% $<4\,\mathrm{\AA}$)",
-            r"$\bullet$ GGKIKFFD anchors HRDL D176 (1.04 $\mathrm{\AA}$)",
+            r"$\bullet$ GGKIKFFD rigid on D176 (1.04 $\mathrm{\AA}$ RMSF)",
             r"$\bullet$ Benign A404V preserved (99.6% bound)",
             r"$\bullet$ N400A/F402A/R405A releases (11.5%)",
         ]),
@@ -25,7 +25,7 @@ def draw(fig):
         (69.8, 100.0, "3. Constitutively Hyperactive", PAL["red_lt"], [
             r"$\bullet$ Toshima $\Delta$C deletes plug (~10$\times$ active)",
             r"$\bullet$ TCGA truncs: N370Tfs*6, R377*, H353fs",
-            r"$\bullet$ Occludes Cofilin-1 (30 res, 0.36 $\mathrm{\AA}$)",
+            r"$\bullet$ Relieves 30-res Cofilin-1 steric clash",
             r"$\bullet$ Substrate cleft permanently exposed",
         ]),
     ]

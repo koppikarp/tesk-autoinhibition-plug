@@ -15,7 +15,7 @@ def draw(fig):
 
     cols = []
     for lbl, v in zip(lbls, vals):
-        if any(c in lbl for c in ("T397A", "T376A", "A404V", "V378I")):
+        if any(c in lbl for c in ("P397A", "T376A", "A404V", "V378I")):
             cols.append(PAL["gray"])
         elif any(c in lbl for c in ("S403D", "S382D")):
             cols.append(PAL["green"])

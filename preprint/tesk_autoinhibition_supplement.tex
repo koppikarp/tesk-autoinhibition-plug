@@ -65,9 +65,9 @@ A Conserved \textgreater{}550-Myr C-Terminal Pseudosubstrate Plug Autoinhibits H
   \item \textbf{Supplementary Table S1:} Cross-species residue numbering reconciliation, C-terminal PTM sites, and Ensembl plug-truncating isoforms.
   \item \textbf{Supplementary Table S2:} Ortholog motif prevalence across 2,924 UniProt sequences (S2a), 100-vertebrate domain conservation (S2b), and switched TESK-vs-LIMK SDR anchors (S2c).
   \item \textbf{Supplementary Table S3:} Atomic plug--cleft contacts, Shrake--Rupley BSA, \texttt{5HVK} Cofilin-1 steric clashes (S3a), and single-sequence ESMFold validation across 13 constructs (S3b).
-  \item \textbf{Supplementary Table S4:} Regional gnomAD v4 constraint in \gene{TESK1}, \gene{TESK2}, \gene{LIMK1}, and \gene{LIMK2} (S4a), Ensembl VEP statistics (S4b), and TCGA PanCan somatic catalog (S4c).
+  \item \textbf{Supplementary Table S4:} Regional gnomAD v4 constraint in \gene{TESK1}, \gene{TESK2}, \gene{LIMK1}, and \gene{LIMK2} (S4a), and Ensembl VEP statistics alongside the TCGA PanCan somatic catalog (S4b).
   \item \textbf{Supplementary Table S5:} GTEx v8 54-tissue pathway co-expression and Human Protein Atlas annotations.
-  \item \textbf{Supplementary Table S6:} OpenMM \texttt{ff14SB} + \texttt{GBn2} single-trajectory MM-GBSA mutational scan (S6a), AlphaFold 3 Server JSON suite, and Biowulf 4.5\,$\mu$s explicit-solvent MD run matrix (S6b).
+  \item \textbf{Supplementary Table S6:} OpenMM \texttt{ff14SB} + \texttt{GBn2} single-trajectory MM-GBSA mutational scan (S6a), 4.5\,$\mu$s Biowulf explicit-solvent MD summary (S6b), and all 18 individual 250\,ns replicate trajectories plus AlphaFold 3 Server job suite (S6c).
   \item \textbf{Supplementary Note S1:} Extended atomic contacts, occluded Cofilin-1 residue list, and methodological scope notes.
 \end{itemize}
 
@@ -103,7 +103,7 @@ Lineage Cohort & Total ($n$) & Has \texttt{V[NS]P[FY]} Plug & Has 14-3-3 \texttt
 Invertebrate TESK (\texttt{INV\_TESK}) & 67 & 8 (11.9\%) & 1 (1.5\%) & 0 (0.0\%) \\
 \bottomrule
 \end{longtable}
-\noindent{\scriptsize *Strict regex \texttt{R.\{1,3\}RSLP}; lancelet \spname{Branchiostoma lanceolatum} (\texttt{A0A8J9YXQ4}, 664\,aa) contains \texttt{HRDLTSK} and \texttt{348-TAVNPFSTIEHLKGGRTKLLDNPS-371} without the 14-3-3 site. The lone 1/625 \gene{LIMK1} \texttt{V[NS]P[FY]} hit (\texttt{A0ACF8G8G6}, \spname{Arapaima gigas}) maps to an N-terminal PDZ residue (\texttt{185-VSPY}), and the lone 1/625 \gene{LIMK1} 14-3-3 regex hit (\texttt{A0A8C7J9J3}) maps to an N-terminal LIM1 residue (\texttt{37-RGRSLP}); 0/1,664 \gene{LIMK1}/\gene{LIMK2} sequences contain a C-terminal plug or dual motif.\par}
+\noindent{\scriptsize\raggedright *Strict regex \texttt{R.\{1,3\}RSLP}; lancelet \spname{Branchiostoma lanceolatum} (\texttt{A0A8J9YXQ4}, 664\,aa) contains \texttt{HRDLTSK} and the plug \texttt{428-VNPFSTIEHLKGGRTKLLD-446} (within extended \texttt{426-SRVNPFSTIEHLKGGRTKLLDNPS-449}) without the 14-3-3 site. The lone 1/625 \gene{LIMK1} \texttt{V[NS]P[FY]} hit (\texttt{A0ACF8G8G6}, \spname{Arapaima gigas}) maps to an N-terminal PDZ residue (\texttt{185-VSPY}), and the lone 1/625 \gene{LIMK1} 14-3-3 regex hit (\texttt{A0A8C7J9J3}) maps to an N-terminal LIM1 residue (\texttt{37-RGRSLP}); 0/1,664 \gene{LIMK1}/\gene{LIMK2} sequences contain a C-terminal plug or dual motif.\par}
 }
 
 \vspace{4pt}
@@ -135,19 +135,36 @@ Gene / Region & Span (aa) & Non-Mammalian AA Identity & Fish AA Identity & Non-M
 {\scriptsize\setlength{\tabcolsep}{4.0pt}\renewcommand{\arraystretch}{1.12}
 \begin{longtable}{@{}llllrr@{}}
 \toprule
-\multicolumn{6}{@{}l}{\textbf{S2c. Four Switched TESK-vs-LIMK SDR Anchors ($\le 5.0$\,{\AA} from Plug; Two-Sided Fisher $p = 0.183$, $\text{OR} = 0.466$)}} \\
+\multicolumn{6}{@{}l}{\textbf{S2c. Four Switched TESK-vs-LIMK SDR Anchors ($\le 5.0$\,{\AA} from Extended Plug 376--399/397--420; Two-Sided Fisher $p = 0.183$, $\text{OR} = 0.466$)}} \\
 \midrule
-\gene{TESK1} / \gene{TESK2} Pos & \gene{LIMK1} / \gene{LIMK2} Pos & TESK Consensus (Freq) & LIMK Consensus (Freq) & JSD & Min Dist to Plug ({\AA}) \\
+\gene{TESK1} / \gene{TESK2} Pos & \gene{LIMK1} / \gene{LIMK2} Pos & TESK Consensus (Freq) & LIMK Consensus (Freq) & JSD & Min Dist to Ext. Plug ({\AA}) \\
 \midrule
 \texttt{K179} / \texttt{K180} & \texttt{H464} / \texttt{H455} & \texttt{K} (1.000) & \texttt{H} (0.979) & 1.000 & 2.61 \\
 \texttt{S220} / \texttt{S219} & \texttt{N512} / \texttt{N509} & \texttt{S} (0.995) & \texttt{N} (1.000) & 1.000 & 2.67 \\
-\texttt{D270} / \texttt{D269} & \texttt{N562} / \texttt{N559} & \texttt{D} (0.984) & \texttt{N} (0.995) & 0.953 & 2.72 \\
+\texttt{D270} / \texttt{D269} & \texttt{N562} / \texttt{N559} & \texttt{D} (0.984) & \texttt{N} (0.995) & 0.953 & 2.72* \\
 \texttt{R230} / \texttt{R229} & \texttt{N522} / \texttt{N519} & \texttt{R} (0.990) & \texttt{N} (0.913) & 0.977 & 4.12 \\
+\bottomrule
+\end{longtable}
+\noindent{\scriptsize *Proximity ($\le 5.0$\,{\AA}) was evaluated across the extended 24-residue plug segments (\gene{TESK1} 376--399; \gene{TESK2} 397--420). \texttt{K179}, \texttt{S220}, and \texttt{R230} contact the 19-residue core (378--396) directly, whereas \texttt{D270.OD2} engages the immediately upstream \texttt{-1} flanking anchor \texttt{R377.NH2} at 2.72\,{\AA} (8.81\,{\AA} to core 378--396).\par}
+}
+
+\section*{Supplementary Table S3: Structural Superposition, BSA, and Single-Sequence ESMFold Benchmark}
+{\scriptsize\setlength{\tabcolsep}{4.0pt}\renewcommand{\arraystretch}{1.12}
+\begin{longtable}{@{}lll@{}}
+\toprule
+\multicolumn{3}{@{}l}{\textbf{S3a. Structural Superposition, Buried Surface Area, and \texttt{5HVK} Cofilin-1 Steric Blockade}} \\
+\midrule
+Metric & Comparison / Model & Measured Value \\
+\midrule
+N-lobe / rigid C-lobe RMSD & \gene{TESK1} (\texttt{AF-Q15569}) vs \gene{TESK2} (\texttt{AF-Q96S53}) & 0.99\,{\AA} (79\,aa) / 0.65\,{\AA} (96 identical aa, excl.\ 188--218) \\
+Shrake--Rupley interface BSA & \gene{TESK1} / \gene{TESK2} plug--cleft complex & 900.4\,{\AA}$^2$ (1,800.9\,{\AA}$^2$ total) / 831.8\,{\AA}$^2$ (1,663.6\,{\AA}$^2$ total) \\
+Crystal co-complex alignment & \gene{TESK1} vs \texttt{5HVK} (\gene{LIMK1} D460N--\gene{Cofilin-1}) & 1.82\,{\AA} rigid C-lobe RMSD (75 identical residues) \\
+\texttt{5HVK} steric overlap / \texttt{ANP}+Mg & \gene{TESK1} plug vs \gene{Cofilin-1} / nucleotide analog & 30 \gene{Cofilin-1} residues $<2.5$\,{\AA} (min 0.36\,{\AA}); \texttt{ANP}+Mg min 3.84\,{\AA} \\
 \bottomrule
 \end{longtable}
 }
 
-\section*{Supplementary Table S3: Structural Superposition, BSA, and Single-Sequence ESMFold Benchmark}
+\vspace{4pt}
 {\scriptsize\setlength{\tabcolsep}{4.0pt}\renewcommand{\arraystretch}{1.12}
 \begin{longtable}{@{}llrrrrr@{}}
 \toprule
@@ -248,7 +265,7 @@ WT & $-$60.92 & 0.00 & WT & $-$61.39 & 0.00 & Wild-type autoinhibited \\
 \texttt{Triple NFR$\rightarrow$AAA} & $-$44.54 & $+$16.38 & \texttt{Triple NFR$\rightarrow$AAA} & $-$42.83 & $+$18.56 & Primary triple-Ala release \\
 \texttt{S403D} & $-$62.42 & $-$1.50 & \texttt{S382D} & $-$59.68 & $+$1.71 & Phosphomimetic (static GBn2) \\
 \texttt{A404V} (\texttt{gnomAD AC=10}) & $-$63.44 & $-$2.52 & \texttt{V378I} (\texttt{gnomAD AC=1}) & $-$62.05 & $-$0.67 & Benign population control \\
-\texttt{T397A} & $-$62.73 & $-$1.81 & \texttt{T376A} & $-$61.45 & $-$0.06 & Inert flanking control \\
+\texttt{P397A} & $-$62.73 & $-$1.81 & \texttt{T376A} & $-$61.45 & $-$0.06 & Inert flanking control \\
 \bottomrule
 \end{longtable}
 }
@@ -273,7 +290,7 @@ System & Plug RMSD ({\AA}) & Bound $<4$\,{\AA} & H-bonds & N-RMSF & C-RMSF & VDW
 }
 
 \vspace{4pt}
-{\scriptsize\setlength{\tabcolsep}{3.5pt}\renewcommand{\arraystretch}{1.12}
+{\scriptsize\setlength{\tabcolsep}{5.2pt}\renewcommand{\arraystretch}{1.12}
 \begin{longtable}{@{}lrrrrrrr@{}}
 \toprule
 \multicolumn{8}{@{}l}{\textbf{S6c. Individual 250\,ns Trajectory Replicate Metrics (50--250\,ns Equilibrated Window; 500 MM/GBSA Frames/Replicate)}} \\

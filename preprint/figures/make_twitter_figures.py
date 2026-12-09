@@ -79,8 +79,8 @@ def make_fig1():
     tracks = [
         ("Human TESK1 (626 aa)", 626, [(53, 316, "Kinase", PAL["blue"]), (378, 396, "", PAL["red"]), (435, 441, "", PAL["green"]), (446, 626, "Pro-rich", PAL["blue_lt"])]),
         ("Human TESK2 (571 aa)", 571, [(49, 313, "Kinase", PAL["blue"]), (399, 417, "", PAL["red"]), (454, 460, "", PAL["green"]), (465, 571, "Pro-rich", PAL["blue_lt"])]),
-        ("Lancelet TESK2 (>550 Myr)", 664, [(45, 309, "Kinase", PAL["blue"]), (348, 371, "", PAL["red"])]),
-        ("Human LIMK1 (0/1,664 orthologs)", 647, [(20, 140, "LIM1/2", PAL["purple_lt"]), (160, 250, "PDZ", PAL["purple_lt"]), (339, 604, "Kinase", PAL["purple"])]),
+        ("Lancelet TESK2 (>550 Myr)", 664, [(53, 317, "Kinase", PAL["blue"]), (428, 446, "", PAL["red"])]),
+        ("Human LIMK1 (0/1,664 C-term)", 647, [(20, 140, "LIM1/2", PAL["purple_lt"]), (160, 250, "PDZ", PAL["purple_lt"]), (339, 604, "Kinase", PAL["purple"])]),
     ]
     for y, (lbl, L, blks) in enumerate(tracks):
         ax1.plot([1, L], [y, y], color=PAL["ink"], lw=1.4, zorder=1)
@@ -99,7 +99,7 @@ def make_fig1():
                  arrowprops=dict(arrowstyle="->", color=PAL["green"], lw=1.0))
     ax1.annotate("pSer456", xy=(457, 1.15), xytext=(515, 1.42), ha="center", fontsize=8.8, color=PAL["ink"],
                  arrowprops=dict(arrowstyle="->", color=PAL["green"], lw=1.0))
-    ax1.text(385, 2.28, "Plug before 14-3-3", ha="left", va="top", fontsize=8.8, style="italic", color=PAL["red"])
+    ax1.text(440, 2.28, "Plug before 14-3-3", ha="left", va="top", fontsize=8.8, style="italic", color=PAL["red"])
     ax1.set_xlabel("Amino acid position", fontsize=10.5)
     ax1.tick_params(labelsize=9.2)
     ax1.set_title("Origin in cephalochordates", fontsize=11.2, fontweight="bold", pad=10)

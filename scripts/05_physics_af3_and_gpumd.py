@@ -120,7 +120,7 @@ else:
             ("Triple_NFR_AAA", [(400,"ALA"),(402,"ALA"),(405,"ALA")]),
             ("S403D (phosphomimetic switch)", [(403,"ASP")]),
             ("A404V (gnomAD AC=10 control)", [(404,"VAL")]),
-            ("T397A (flank control)", [(397,"ALA")]),
+            ("P397A (flank control)", [(397,"ALA")]),
         ]),
         ("TESK1", TD / "AF-Q15569.pdb", (54, 316) if plat_name == "OpenCL" else (164, 286), (376, 399), [
             ("N379A (cleft H-bond)", [(379,"ALA")]),
