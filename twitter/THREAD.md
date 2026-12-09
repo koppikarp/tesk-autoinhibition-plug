@@ -15,7 +15,7 @@ All tweets verified **<= 280 characters** (accounting for X/Twitter's 23-charact
 ---
 
 ### Tweet 3 *(text only)*
-> Because AlphaFold isn't enough alone, we cross-checked with an independent folding model (ESMFold) and aligned to the sister kinase–Cofilin crystal structure. Both dock the plug at sub-angstrom match inside the pocket, burying ~850 Å² and clashing with 31 Cofilin residues.
+> Because AlphaFold alone isn't enough, we cross-checked with an independent folding model (ESMFold) and aligned onto the sister kinase–Cofilin crystal structure. The plug buries ~830–900 Å² and directly clashes with 31 Cofilin residues, including its Ser3 target site.
 
 ---
 

@@ -102,7 +102,7 @@ def make_fig1():
     ax1.text(440, 2.28, "Plug before 14-3-3", ha="left", va="top", fontsize=8.8, style="italic", color=PAL["red"])
     ax1.set_xlabel("Amino acid position", fontsize=10.5)
     ax1.tick_params(labelsize=9.2)
-    ax1.set_title("Origin in cephalochordates", fontsize=11.2, fontweight="bold", pad=10)
+    ax1.set_title("Chordate stem origin (>550 Myr)", fontsize=11.2, fontweight="bold", pad=10)
 
     # Panel B: Zero-MSA ESMFold docking + steric clash summary
     _despine(ax2, left=True)
