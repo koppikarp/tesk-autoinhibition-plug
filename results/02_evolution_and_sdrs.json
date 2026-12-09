@@ -16645,32 +16645,47 @@
     "TESK1": {
       "total": 496,
       "has_vnpf": 445,
-      "has_1433": 160,
-      "has_both": 150
+      "has_1433": 263,
+      "has_both": 247,
+      "has_both_downstream": 228,
+      "has_1433_rslp": 160,
+      "has_both_rslp": 150
     },
     "TESK2": {
       "total": 697,
       "has_vnpf": 464,
-      "has_1433": 598,
-      "has_both": 440
+      "has_1433": 561,
+      "has_both": 418,
+      "has_both_downstream": 417,
+      "has_1433_rslp": 598,
+      "has_both_rslp": 440
     },
     "LIMK1": {
       "total": 625,
       "has_vnpf": 1,
-      "has_1433": 1,
-      "has_both": 0
+      "has_1433": 48,
+      "has_both": 0,
+      "has_both_downstream": 0,
+      "has_1433_rslp": 1,
+      "has_both_rslp": 0
     },
     "LIMK2": {
       "total": 1039,
       "has_vnpf": 0,
-      "has_1433": 0,
-      "has_both": 0
+      "has_1433": 31,
+      "has_both": 0,
+      "has_both_downstream": 0,
+      "has_1433_rslp": 0,
+      "has_both_rslp": 0
     },
     "INV_TESK": {
       "total": 67,
       "has_vnpf": 8,
-      "has_1433": 1,
-      "has_both": 0
+      "has_1433": 21,
+      "has_both": 4,
+      "has_both_downstream": 0,
+      "has_1433_rslp": 1,
+      "has_both_rslp": 0
     }
   }
 }

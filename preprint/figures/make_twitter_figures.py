@@ -79,7 +79,7 @@ def make_fig1():
     tracks = [
         ("Human TESK1 (626 aa)", 626, [(53, 316, "Kinase", PAL["blue"]), (378, 396, "", PAL["red"]), (435, 441, "", PAL["green"]), (446, 626, "Pro-rich", PAL["blue_lt"])]),
         ("Human TESK2 (571 aa)", 571, [(49, 313, "Kinase", PAL["blue"]), (399, 417, "", PAL["red"]), (454, 460, "", PAL["green"]), (465, 571, "Pro-rich", PAL["blue_lt"])]),
-        ("Lancelet TESK2 (>550 Myr)", 664, [(53, 317, "Kinase", PAL["blue"]), (428, 446, "", PAL["red"])]),
+        ("Lancelet TESK (>550 Myr)", 664, [(53, 317, "Kinase", PAL["blue"]), (428, 446, "", PAL["red"])]),
         ("Human LIMK1 (0/1,664 C-term)", 647, [(20, 140, "LIM1/2", PAL["purple_lt"]), (160, 250, "PDZ", PAL["purple_lt"]), (339, 604, "Kinase", PAL["purple"])]),
     ]
     for y, (lbl, L, blks) in enumerate(tracks):

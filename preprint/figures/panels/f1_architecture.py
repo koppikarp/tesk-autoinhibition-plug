@@ -1,4 +1,4 @@
-"""Figure 1, Panel A: Domain architecture of human TESK1/TESK2, lancelet TESK2, and LIMK1."""
+"""Figure 1, Panel A: Domain architecture of human TESK1/TESK2, lancelet TESK, and LIMK1."""
 from matplotlib.patches import FancyBboxPatch
 from style import PAL
 
@@ -31,7 +31,7 @@ def draw(fig):
             (454, 460, "", PAL["green"]),
             (465, 571, "Pro-rich", PAL["blue_lt"]),
         ]),
-        ("Lancelet TESK2 (A0A8J9YXQ4, >550 Myr)", 664, [
+        ("Lancelet TESK (A0A8J9YXQ4, >550 Myr)", 664, [
             (53, 317, "Kinase", PAL["blue"]),
             (428, 446, "", PAL["red"]),
         ]),

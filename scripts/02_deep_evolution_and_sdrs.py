@@ -312,15 +312,29 @@ for x in sorted([z for z in sdr_rows if z["is_sdr"] and z["near_plug_5A"]], key=
 
 # Also test UniProt vertebrate orthologs for plug + 14-3-3 motif presence across taxonomic classes!
 def check_ortholog_motifs(rows, name):
-    stats = {"total": len(rows), "has_vnpf": 0, "has_1433": 0, "has_both": 0}
+    stats = {
+        "total": len(rows),
+        "has_vnpf": 0,
+        "has_1433": 0,
+        "has_both": 0,
+        "has_both_downstream": 0,
+        "has_1433_rslp": 0,
+        "has_both_rslp": 0,
+    }
     examples = []
     for r in rows:
         seq = r["seq"]
-        hv = re.search(r"V[NS]P[FY]", seq) is not None
-        h14 = re.search(r"R.{1,3}RSLP", seq) is not None
+        mv = re.search(r"V[NS]P[FY]", seq)
+        hv = mv is not None
+        h14 = re.search(r"R..S.P", seq) is not None
+        h14_down = hv and re.search(r"R..S.P", seq[mv.end():]) is not None
+        h14_rslp = re.search(r"R.{1,3}RSLP", seq) is not None
         if hv: stats["has_vnpf"] += 1
         if h14: stats["has_1433"] += 1
         if hv and h14: stats["has_both"] += 1
+        if h14_down: stats["has_both_downstream"] += 1
+        if h14_rslp: stats["has_1433_rslp"] += 1
+        if hv and h14_rslp: stats["has_both_rslp"] += 1
         if any(k in r["lin"] for k in ("Petromyzon","Chondrichthyes","Amphibia","Actinopterygii","Coelacanth","Arthropoda","Echinodermata","Mollusca")) and len(examples) < 12:
             examples.append((r["acc"], r["org"], r["len"], hv, h14))
     print(f"\n  UniProt orthologs {name}: {stats}")

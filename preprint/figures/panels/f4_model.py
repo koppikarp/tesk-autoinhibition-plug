@@ -13,7 +13,7 @@ def draw(fig):
         (0.0, 29.8, "1. Basal Autoinhibited State", PAL["red_lt"], [
             r"$\bullet$ VNPFSxR[E/Q]DL sits in cleft",
             r"$\bullet$ BSA: 832–900 $\mathrm{\AA}^2$ (30 Cofilin res)",
-            r"$\bullet$ K414/D396 locks HRDL triad",
+            r"$\bullet$ K414/D396 locks HRDLTSK loop",
             r"$\bullet$ Conserved $>550$ Myr in chordates",
         ]),
         (35.1, 64.9, r"2. Phospho-14-3-3$\beta$ Switch", PAL["green_lt"], [

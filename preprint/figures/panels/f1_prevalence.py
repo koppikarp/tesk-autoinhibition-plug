@@ -1,4 +1,4 @@
-"""Figure 1, Panel C: Prevalence of V[NS]P[FY] plug and 14-3-3 motif across 2,924 orthologs."""
+"""Figure 1, Panel C: Prevalence of V[NS]P[FY] plug and 14-3-3 motif across 2,924 homologs."""
 import json
 import numpy as np
 from style import PAL, RES_DIR
@@ -26,12 +26,12 @@ def draw(fig):
         ax.text(x[i] - w + dx, val + 1.8, f"{val:.0f}%", ha="center", va="bottom", fontsize=5.8, color=PAL["ink"])
     for i, val in enumerate(both):
         if val > 0:
-            dx = 0.06 if i in (0, 1) else 0.0
+            dx = 0.09 if i in (0, 1, 4) else 0.0
             ax.text(x[i] + w + dx, val + 1.8, f"{val:.0f}%", ha="center", va="bottom", fontsize=5.8, color=PAL["ink"])
 
     ax.set_xticks(x)
     ax.set_xticklabels(labels, fontsize=6.8)
     ax.set_ylim(0, 114)
-    ax.set_ylabel("UniProt orthologs (%)", fontsize=7.5)
+    ax.set_ylabel("UniProt homologs (%)", fontsize=7.5)
     ax.set_title("Lineage co-retention vs LIMK1/2", fontsize=8.0, fontweight="bold", pad=5)
     ax.legend(loc="upper right", frameon=False, fontsize=6.8)

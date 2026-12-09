@@ -20,7 +20,7 @@ def draw(fig):
     ]
 
     ax.text(0.00, 0.94, "Taxon / Accession", fontsize=6.8, fontweight="bold", color=PAL["ink"])
-    ax.text(0.41, 0.94, "Autoinhibitory Plug", fontsize=6.8, fontweight="bold", color=PAL["ink"])
+    ax.text(0.41, 0.94, "Extended Plug (24 aa)", fontsize=6.8, fontweight="bold", color=PAL["ink"])
     ax.text(0.82, 0.94, "14-3-3", fontsize=6.8, fontweight="bold", color=PAL["ink"])
     ax.plot([0.00, 1.00], [0.90, 0.90], color=PAL["ink"], lw=0.8)
 

@@ -67,7 +67,7 @@ axA = fig.add_subplot(gs[0, 0])
 tracks = [
     ("Human TESK1 (Q15569, 626 aa)", 626, [(1,52,"N", "#CCCCCC"), (53,316,"Kinase Domain", C_BLUE), (378,396,"Plug", C_ORANGE), (437,438,"14-3-3 pS437", C_TEAL), (446,626,"Pro-rich (SPRED1)", C_SKY)]),
     ("Human TESK2 (Q96S53, 571 aa)", 571, [(1,48,"N", "#CCCCCC"), (49,313,"Kinase Domain", C_BLUE), (399,417,"Plug", C_ORANGE), (456,457,"14-3-3 pS456", C_TEAL), (465,571,"Pro-rich", C_SKY)]),
-    ("Lancelet TESK2 (A0A8J9YXQ4, 664 aa)\n>550 Myr ancestral chordate", 664, [(45,309,"Kinase", C_BLUE), (350,368,"Plug (No 14-3-3)", C_ORANGE)]),
+    ("Lancelet TESK (A0A8J9YXQ4, 664 aa)\n>550 Myr ancestral chordate", 664, [(45,309,"Kinase", C_BLUE), (428,446,"Plug (No 14-3-3)", C_ORANGE)]),
     ("Human LIMK1 (P53667, 647 aa)\nSister kinase (negative control)", 647, [(20,140,"LIM1/2", C_GRAY), (160,250,"PDZ", "#AAAAAA"), (339,604,"Kinase Domain", C_PURPLE)]),
 ]
 axA.set_xlim(-15, 700); axA.set_ylim(-0.6, 3.8); axA.invert_yaxis()
@@ -87,7 +87,7 @@ for y, (lbl, L, blks) in enumerate(tracks):
         axA.annotate("Plug (399-417)", xy=(408, y-0.17), xytext=(385, y-0.43), ha="center", fontsize=7.3, fontweight="bold", color=C_ORANGE, arrowprops=dict(arrowstyle="->", color=C_ORANGE, lw=1))
         axA.annotate("pSer456", xy=(456, y+0.17), xytext=(495, y+0.41), ha="center", fontsize=7.3, fontweight="bold", color=C_TEAL, arrowprops=dict(arrowstyle="->", color=C_TEAL, lw=1))
     elif "Lancelet" in lbl:
-        axA.annotate("Plug (350-368; no 14-3-3)", xy=(359, y-0.17), xytext=(430, y-0.38), ha="center", fontsize=7.3, color=C_ORANGE, style="italic", arrowprops=dict(arrowstyle="->", color=C_ORANGE, lw=0.9))
+        axA.annotate("Plug (428-446; no 14-3-3)", xy=(437, y-0.17), xytext=(460, y-0.38), ha="center", fontsize=7.3, color=C_ORANGE, style="italic", arrowprops=dict(arrowstyle="->", color=C_ORANGE, lw=0.9))
     axA.text(-10, y-0.25, lbl, ha="left", va="bottom", fontsize=7.8, fontweight="bold")
 axA.set_yticks([]); axA.set_xlabel("Amino acid residue")
 axA.set_title("A. Domain Architecture & Autoinhibitory Elements")
@@ -132,7 +132,7 @@ for i, v in enumerate(vnp_pct):
 for i, v in enumerate(both_pct):
     axC.text(xp[i]+w, v+1.5, f"{v:.1f}%", ha="center", fontsize=7)
 axC.set_xticks(xp); axC.set_xticklabels(fams)
-axC.set_ylim(0, 105); axC.set_ylabel("% of UniProt orthologs")
+axC.set_ylim(0, 105); axC.set_ylabel("% of UniProt homologs")
 axC.set_title("C. Taxonomic Co-Retention vs LIMK1/2 (n=2,924)")
 axC.legend(loc="upper right", frameon=False)
 
@@ -194,7 +194,7 @@ axB.bar(range(len(labels_v)), dists_v, color=cols_v, edgecolor=C_DARK, lw=0.6)
 axB.axhline(1.5, color=C_TEAL, ls="--", lw=1, label="1.5 A conserved backbone threshold")
 axB.set_xticks(range(len(labels_v))); axB.set_xticklabels(labels_v, rotation=55, ha="right", fontsize=7)
 axB.set_ylabel("C-alpha distance after rigid C-lobe fit (A)")
-axB.set_title("B. Sub-Angstrom Paralog Pose Match & Cofilin Clash")
+axB.set_title("B. N-Terminal Sub-Angstrom Paralog Pose Match & Cofilin Clash")
 bsa1 = d3["bsa"]["TESK1"]["bsa_A2"]; bsa2 = d3["bsa"]["TESK2"]["bsa_A2"]
 n_cof = len(d3["cofilin_clashed_residues"])
 axB.text(0.03, 0.88, f"TESK1 BSA = {bsa1} A^2 | TESK2 BSA = {bsa2} A^2\n5HVK Cofilin-1 occluded (<2.5A): {n_cof} res (min {d3['cofilin_min_dist']} A)\nRigid C-lobe RMSD = {d3['clobe_t1_t2_rmsd']} A | 5HVK RMSD = {d3['clobe_5hvk_rmsd']} A",
@@ -423,7 +423,7 @@ states = [
     (2, 31, "STATE 1: AUTOINHIBITED\n(Basal Resting)", "#FFF3E0", C_ORANGE,
      ["• VNPFSxR[E/Q]DL plug occupies\n  the Cofilin-binding cleft",
       "• BSA 832–900 A^2; occludes\n  30 Cofilin-1 residues",
-      "• K414/D396 contacts HRDL\n  D176/K179 catalytic triad",
+      "• K414/D396 contacts HRDLTSK\n  Asp176/Lys179 catalytic loop",
       "• F416/L395 contacts P-loop;\n  Cofilin docking blocked"]),
     (35.5, 64.5, "STATE 2: 14-3-3beta SWITCHED\n(pSer437 / pSer456)", "#E8F5E9", C_TEAL,
      ["• 14-3-3beta binds pSer437\n  (TESK1) / pSer456 (TESK2)",
