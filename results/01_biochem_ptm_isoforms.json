@@ -1,0 +1,506 @@
+{
+  "literature": {
+    "toshima_tesk1_1433": [
+      {
+        "pmid": "11555644",
+        "pmcid": null,
+        "doi": "10.1074/jbc.m104620200",
+        "year": "2001",
+        "journal": null,
+        "title": "Binding of 14-3-3beta regulates the kinase activity and subcellular localization of testicular protein kinase 1.",
+        "abstract": "Testicular protein kinase 1 (TESK1) is a serine/threonine kinase that phosphorylates cofilin and induces actin cytoskeletal reorganization. The kinase activity of TESK1 is stimulated by integrin-mediated signaling pathways, but the mechanism of regulation has remained unknown. By using the yeast two-hybrid system, we identified 14-3-3beta to be the binding protein of TESK1. Specific interaction between TESK1 and 14-3-3beta became evident in in vitro and in vivo co-precipitation assays. 14-3-3beta interacts with TESK1 through the C-terminal region of TESK1 and in a manner dependent on the phosphorylation of Ser-439 within an RXXSXP motif. Binding of 14-3-3beta inhibited the kinase activity of TESK1. During cell spreading on fibronectin, the TESK1/14-3-3beta interaction significantly decreased, in a time course that inversely correlated with increase in TESK1 kinase activity. Thus, the dissociation of 14-3-3beta from a TESK1/14-3-3beta complex is likely to be involved in the integrin-mediated TESK1 activation. In HeLa cells, TESK1, together with 14-3-3beta, accumulated at the cell periphery when cells were plated on fibronectin, whereas they were diffusely distributed in the cytoplasm in the case of non-stimulated cells. We propose that 14-3-3beta plays important roles in regulating the kinase activity of TESK1 and localizing TESK1 to cell adhesion sites following integrin stimulation."
+      }
+    ],
+    "toshima_tesk2": [
+      {
+        "pmid": "31997804",
+        "pmcid": "PMC7059588",
+        "doi": "10.4103/1673-5374.274330",
+        "year": "2020",
+        "journal": null,
+        "title": "The role of cofilin in age-related neuroinflammation.",
+        "abstract": "Aging brain becomes susceptible to neurodegenerative diseases due to the shifting of microglia and astrocyte phenotypes to an active \"pro-inflammatory\" state, causing chronic low-grade neuroinflammation. Despite the fact that the role of neuroinflammation during aging has been extensively studied in recent years, the underlying causes remain unclear. The identification of relevant proteins and understanding their potential roles in neuroinflammation can help explain their potential of becoming biomarkers in the aging brain and as drug targets for prevention and treatment. This will eventually reduce the chances of developing neurodegenerative diseases and promote healthier lives in the elderly. In this review, we have summarized the morphological and cellular changes in the aging brain, the effects of age-related neuroinflammation, and the potential role of cofilin-1 during neuroinflammation. We also discuss other factors contributing to brain aging and neuroinflammation."
+      },
+      {
+        "pmid": "33324642",
+        "pmcid": "PMC7726191",
+        "doi": "10.3389/fcell.2020.584898",
+        "year": "2020",
+        "journal": null,
+        "title": "Role of Cofilin in Alzheimer's Disease.",
+        "abstract": "Alzheimer's disease (AD) is a degenerative neurological disease and has an inconspicuous onset and progressive development. Clinically, it is characterized by severe dementia manifestations, including memory impairment, aphasia, apraxia, loss of recognition, impairment of visual-spatial skills, executive dysfunction, and changes in personality and behavior. Its etiology is unknown to date. However, several cellular biological signatures of AD have been identified such as synaptic dysfunction, \u03b2-amyloid plaques, hyperphosphorylated tau, cofilin-actin rods, and Hirano bodies which are related to the actin cytoskeleton. Cofilin is one of the most affluent and common actin-binding proteins and plays a role in cell motility, migration, shape, and metabolism. They also play an important role in severing actin filament, nucleating, depolymerizing, and bundling activities. In this review, we summarize the structure of cofilins and their functional and regulating roles, focusing on the synaptic dysfunction, \u03b2-amyloid plaques, hyperphosphorylated tau, cofilin-actin rods, and Hirano bodies of AD."
+      },
+      {
+        "pmid": "11418599",
+        "pmcid": null,
+        "doi": "10.1074/jbc.m102988200",
+        "year": "2001",
+        "journal": null,
+        "title": "Cofilin phosphorylation and actin reorganization activities of testicular protein kinase 2 and its predominant expression in testicular Sertoli cells.",
+        "abstract": "We previously identified testicular protein kinase 1 (TESK1), which phosphorylates cofilin and induces actin cytoskeletal reorganization. We now report identification and characterization of another member of a TESK family, testicular protein kinase 2 (TESK2), with 48% amino acid identity with TESK1. Like TESK1, TESK2 phosphorylated cofilin specifically at Ser-3 and induced formation of actin stress fibers and focal adhesions. Both TESK1 and TESK2 are highly expressed in the testis, but in contrast to TESK1, which is predominantly expressed in testicular germ cells, TESK2 is expressed predominantly in nongerminal Sertoli cells. Thus, TESK1 and TESK2 seem to play distinct roles in spermatogenesis. In HeLa cells, TESK1 was localized mainly in the cytoplasm, whereas TESK2 was localized mainly in the nucleus, which means that TESK1 and TESK2 likely have distinct cellular functions. Because the kinase-inactive mutant of TESK2 was localized in the cytoplasm, nuclear/cytoplasmic localization of TESK2 depends on its kinase activity. A TESK2 mutant lacking the C-terminal noncatalytic region had about a 10-fold higher kinase activity in vitro and, when expressed in HeLa cells, induced punctate actin aggregates in the cytoplasm and unusual condensation and fragmentation of nuclei, followed by apoptosis. Thus, we propose that the C-terminal region plays important roles in regulating the kinase activity and cellular functions of TESK2."
+      },
+      {
+        "pmid": "27153537",
+        "pmcid": "PMC4860616",
+        "doi": "10.1016/j.molcel.2016.04.001",
+        "year": "2016",
+        "journal": null,
+        "title": "Structural Basis for Noncanonical Substrate Recognition of Cofilin/ADF Proteins by LIM Kinases.",
+        "abstract": "Cofilin/actin-depolymerizing factor (ADF) proteins are critical nodes that relay signals from protein kinase cascades to the actin cytoskeleton, in particular through site-specific phosphorylation at residue Ser3. This is important for regulation of the roles of\u00a0cofilin in severing and stabilizing actin filaments. Consequently, cofilin/ADF Ser3 phosphorylation is tightly controlled as an almost exclusive substrate for LIM kinases. Here we determine the LIMK1:cofilin-1 co-crystal structure. We find an interface that is distinct from canonical kinase-substrate interactions. We validate this previously unobserved mechanism for high-fidelity kinase-substrate recognition by in\u00a0vitro kinase assays, examination of cofilin phosphorylation in mammalian cells, and functional analysis in S.\u00a0cerevisiae. The interface is conserved across all LIM kinases. Remarkably, we also observe both pre- and postphosphotransfer states in the same crystal lattice. This study therefore provides a molecular understanding of how kinase-substrate recognition acts as a gatekeeper to regulate actin cytoskeletal dynamics."
+      },
+      {
+        "pmid": "15584898",
+        "pmcid": "PMC1134992",
+        "doi": "10.1042/bj20041181",
+        "year": "2005",
+        "journal": null,
+        "title": "Sprouty-4 negatively regulates cell spreading by inhibiting the kinase activity of testicular protein kinase.",
+        "abstract": "TESK1 (testicular protein kinase 1) is a serine/threonine kinase that phosphorylates cofilin and plays a critical role in integrin-mediated actin cytoskeletal reorganization and cell spreading. We previously showed that TESK1 interacts with Sprouty-4 (referred to as Spry4), an inhibitor of growth factor-induced Ras/MAP (mitogen-activated protein) kinase signalling, but the functional role of this interaction has remained unknown. In the present study, we show that Spry4 inhibits the kinase activity of TESK1 by binding to it through the C-terminal cysteine-rich region. Expression of Spry4 in cultured cells suppressed integrin-mediated cell spreading, and TESK1 reversed the inhibitory effect of Spry4 on cell spreading. Furthermore, Spry4 suppressed integrin- and TESK1-mediated cofilin phosphorylation during the spreading of cells on laminin. These findings suggest that Spry4 suppresses cell spreading by inhibiting the kinase activity of TESK1. Although tyrosine phosphorylation is required for the inhibitory activity of Spry4 on a Ras/MAP kinase pathway, mutation of the corresponding tyrosine residue (Tyr-75 in human Spry4) to an alanine had no apparent effect on its inhibitory actions on TESK1 activity and cell spreading, which suggests a novel cellular function of Spry to regulate the actin cytoskeleton, independent of its inhibitory activity on the Ras/MAP kinase signalling."
+      },
+      {
+        "pmid": "12684437",
+        "pmcid": "PMC6742113",
+        "doi": "10.1523/jneurosci.23-07-02527.2003",
+        "year": "2003",
+        "journal": null,
+        "title": "Control of growth cone motility and morphology by LIM kinase and Slingshot via phosphorylation and dephosphorylation of cofilin.",
+        "abstract": "Growth cone motility and morphology are based on actin-filament dynamics. Cofilin plays an essential role for the rapid turnover of actin filaments by severing and depolymerizing them. The activity of cofilin is repressed by phosphorylation at Ser3 by LIM kinase (LIMK, in which LIM is an acronym of the three gene products Lin-11, Isl-1, and Mec-3) and is reactivated by dephosphorylation by phosphatases, termed Slingshot (SSH). We investigated the roles of cofilin, LIMK, and SSH in the growth cone motility and morphology and neurite extension by expressing fluorescence protein-labeled cofilin, LIMK1, SSH1, or their mutants in chick dorsal root ganglion (DRG) neurons and then monitoring live images of growth cones by time-lapse video fluorescence microscopy. The expression of LIMK1 remarkably repressed growth cone motility and neurite extension, whereas the expression of SSH1 or a nonphosphorylatable S3A mutant of cofilin enhanced these events. The fan-like shape of growth cones was disorganized by the expression of any of these proteins. The repressive effects on growth cone behavior by LIMK1 expression were significantly rescued by the coexpression of S3A-cofilin or SSH1. These findings suggest that LIMK1 and SSH1 play critical roles in controlling growth cone motility and morphology and neurite extension by regulating the activity of cofilin and may be involved in signaling pathways that regulate stimulus-induced growth cone guidance. Using various mutants of cofilin, we also obtained evidence that the actin-filament-severing activity of cofilin is critical for growth cone motility and neurite extension."
+      }
+    ],
+    "tesk1_spred_spry": [
+      {
+        "pmid": "39456824",
+        "pmcid": "PMC11507918",
+        "doi": "10.3390/ijms252011043",
+        "year": "2024",
+        "journal": null,
+        "title": "SPROUTY2, a Negative Feedback Regulator of Receptor Tyrosine Kinase Signaling, Associated with Neurodevelopmental Disorders: Current Knowledge and Future Perspectives.",
+        "abstract": "Growth-factor-induced cell signaling plays a crucial role in development; however, negative regulation of this signaling pathway is important for sustaining homeostasis and preventing diseases. SPROUTY2 (SPRY2) is a potent negative regulator of receptor tyrosine kinase (RTK) signaling that binds to GRB2 during RTK activation and inhibits the GRB2-SOS complex, which inhibits RAS activation and attenuates the downstream RAS/ERK signaling cascade. SPRY was formerly discovered in <i>Drosophila</i> but was later discovered in higher eukaryotes and was found to be connected to many developmental abnormalities. In several experimental scenarios, increased SPRY2 protein levels have been observed to be involved in both peripheral and central nervous system neuronal regeneration and degeneration. SPRY2 is a desirable pharmaceutical target for improving intracellular signaling activity, particularly in the RAS/ERK pathway, in targeted cells because of its increased expression under pathological conditions. However, the role of SPRY2 in brain-derived neurotrophic factor (BDNF) signaling, a major signaling pathway involved in nervous system development, has not been well studied yet. Recent research using a variety of small-animal models suggests that SPRY2 has substantial therapeutic promise for treating a range of neurological conditions. This is explained by its function as an intracellular ERK signaling pathway inhibitor, which is connected to a variety of neuronal activities. By modifying this route, SPRY2 may open the door to novel therapeutic approaches for these difficult-to-treat illnesses. This review integrates an in-depth analysis of the structure of SPRY2, the role of its major interactive partners in RTK signaling cascades, and their possible mechanisms of action. Furthermore, this review highlights the possible role of SPRY2 in neurodevelopmental disorders, as well as its future therapeutic implications."
+      },
+      {
+        "pmid": "34071546",
+        "pmcid": "PMC8226934",
+        "doi": "10.3390/cells10061342",
+        "year": "2021",
+        "journal": null,
+        "title": "Negative Regulation of FGFR (Fibroblast Growth Factor Receptor) Signaling.",
+        "abstract": "FGFR (fibroblast growth factor receptor) signaling controls fundamental processes in embryonic, fetal and adult human life. The magnitude, duration, and location of FGFR signaling must be strictly controlled in order to induce the correct biological response. Uncontrolled receptor signaling has been shown to lead to a variety of diseases, such as skeletal disorders and cancer. Here we review the numerous cellular mechanisms that regulate and turn off FGFR signaling, once the receptor is activated. These mechanisms include endocytosis and endocytic sorting, phosphatase activity, negative regulatory proteins and negative feedback phosphorylation events. The mechanisms act together simultaneously or sequentially, controlling the same or different steps in FGFR signaling. Although more work is needed to fully understand the regulation of FGFR signaling, it is clear that the cells in our body have evolved an extensive repertoire of mechanisms that together keep FGFR signaling tightly controlled and prevent excess FGFR signaling."
+      },
+      {
+        "pmid": "36150525",
+        "pmcid": null,
+        "doi": "10.1016/j.pbiomolbio.2022.09.006",
+        "year": "2022",
+        "journal": null,
+        "title": "The role of Actopaxin in tumor metastasis.",
+        "abstract": "Actopaxin is a newly discovered focal adhesions (FAs) protein, actin-binding protein and pseudopodia-enriched molecule. It can not only bind to a variety of FAs proteins (such as Paxillin, ILK and PINCH) and non-FAs proteins (such as TESK1, CdGAP, \u03b22-adaptin, G3BP2, ADAR1 and CD29), but also participates in multiple signaling pathways. Thus, it plays a crucial role in regulating important processes of tumor metastasis, including matrix degradation, migration, and invasion, etc. This review covers the latest progress in the structure and function of Actopaxin, its interaction with other proteins as well as its involvement in regulating tumor development and metastasis. Additionally, the current limitations for Actopaxin related studies and the possible research directions on it in the future are also discussed. It is hoped that this review can assist relevant researchers to obtain a deep understanding of the role that Actopaxin plays in tumor progression, and also enlighten further research and development of therapeutic approaches for the treatment of tumor metastasis."
+      },
+      {
+        "pmid": "39164253",
+        "pmcid": "PMC11336179",
+        "doi": "10.1038/s41467-024-51488-2",
+        "year": "2024",
+        "journal": null,
+        "title": "Mdm2 requires Sprouty4 to regulate focal adhesion formation and metastasis independent of p53.",
+        "abstract": "Although the E3 ligase Mdm2 and its homologue and binding partner MdmX are the major regulators of the p53 tumor suppressor protein, it is now evident that Mdm2 and MdmX have multiple functions that do not involve p53. As one example, it is known that Mdm2 can regulate cell migration, although mechanistic insight into this function is still lacking. Here we show in cells lacking p53 expression that knockdown of Mdm2 or MdmX, as well as pharmacological inhibition of the Mdm2/MdmX complex, not only reduces cell migration and invasion, but also impairs cell spreading and focal adhesion formation. In addition, Mdm2 knockdown decreases metastasis in vivo. Interestingly, Mdm2 downregulates the expression of Sprouty4, which is required for the Mdm2 mediated effects on cell migration, focal adhesion formation and metastasis. Further, our findings indicate that Mdm2 dampening of Sprouty4 is a prerequisite for maintaining RhoA levels in the cancer cells that we have studied. Taken together we describe a molecular mechanism whereby the Mdm2/MdmX complex through Sprouty4 regulates cellular processes leading to increase metastatic capability independently of p53."
+      },
+      {
+        "pmid": "32746944",
+        "pmcid": "PMC7397656",
+        "doi": "10.1186/s40035-020-00211-4",
+        "year": "2020",
+        "journal": null,
+        "title": "Inflammation-induced PINCH expression leads to actin depolymerization and mitochondrial mislocalization in neurons.",
+        "abstract": "<h4>Background</h4>Diseases and disorders with a chronic neuroinflammatory component are often linked with changes in brain metabolism. Among neurodegenerative disorders, people living with human immunodeficiency virus (HIV) and Alzheimer's disease (AD) are particularly vulnerable to metabolic disturbances, but the mechanistic connections of inflammation, neurodegeneration and bioenergetic deficits in the central nervous system (CNS) are poorly defined. The particularly interesting new cysteine histidine-rich-protein (PINCH) is nearly undetectable in healthy mature neurons, but is robustly expressed in tauopathy-associated neurodegenerative diseases including HIV infection and AD. Although robust PINCH expression has been reported in neurons in the brains of patients with HIV and AD, the molecular mechanisms and cellular consequences of increased PINCH expression in CNS disease remain largely unknown.<h4>Methods</h4>We investigated the regulatory mechanisms responsible for PINCH protein-mediated changes in bioenergetics, mitochondrial subcellular localization and bioenergetic deficits in neurons exposed to physiological levels of TNF\u03b1 or the HIV protein\u00a0Tat. Changes in the PINCH-ILK-Parvin (PIP) complex association with cofilin and TESK1 were assessed to identify factors responsible for actin depolymerization and mitochondrial mislocalization. Lentiviral and pharmacological inhibition experiments were conducted to confirm PINCH specificity and to reinstate proper protein-protein complex communication.<h4>Results</h4>We identified MEF2A as the PINCH transcription factor in neuroinflammation and determined\u00a0the biological consequences of increased PINCH in neurons. TNF\u03b1-mediated activation of MEF2A via increased cellular calcium induced PINCH, leading to disruption of the PIP ternary complex, cofilin activation by TESK1 inactivation, and actin depolymerization. The disruption of actin led to perinuclear mislocalization of mitochondria by destabilizing the kinesin-dependent mitochondrial transport machinery, resulting in impaired neuronal metabolism. Blocking TNF\u03b1-induced PINCH expression\u00a0preserved mitochondrial localization and maintained metabolic functioning.<h4>Conclusions</h4>This study reported for the first time the mechanistic and biological consequences of PINCH expression in CNS neurons in diseases with a chronic neuroinflammation component. Our findings point to the maintenance of PINCH at normal physiological levels as a potential\u00a0new therapeutic target for neurodegenerative diseases with impaired metabolisms."
+      },
+      {
+        "pmid": "41422144",
+        "pmcid": "PMC12820296",
+        "doi": "10.1038/s41598-025-32288-0",
+        "year": "2025",
+        "journal": null,
+        "title": "Missense variant in TTBK2 kinase domain causes loss of function and impaired protein phosphorylation.",
+        "abstract": "Tau tubulin kinase 2 (TTBK2) is a ubiquitous serine-threonine protein kinase implicated in diverse cellular processes, including microtubule regulation, ciliogenesis, synaptic signaling, and the phosphorylation of key proteins like TDP-43. Despite its relevance, many aspects of TTBK2 function in both physiological and pathological conditions remain poorly understood. Truncating variants in TTBK2 gene cause spinocerebellar ataxia type 11 (SCA11), a rare form of autosomal dominant cerebellar ataxia. However, the functional consequences and pathogenic potential of missense variants have yet to be elucidated. In this study, we developed a CRISPR/Cas9 knock-in cell model harboring a missense variant in TTBK2 kinase domain (NM_173500.4:c.625\u00a0C\u2009>\u2009T; p.Leu209Phe) to evaluate its impact on TTBK2 expression, associated protein levels, and phosphoproteomic profiles. TTBK2 missense variant (TTBK2-L209F) was associated with reduced TTBK2 protein levels, altered levels of cytoskeleton-related proteins, and impaired kinase activity, namely toward TDP-43. Phosphoproteomic analyses identified dysregulation in pathways linked to gene regulation, protein degradation, cytoskeletal organization, and TGF-\u03b2 signaling. These findings provide valuable insights into the biological roles of TTBK2 in cellular signaling. Moreover, this study underscores the importance of functional studies to better understand the consequences of TTBK2 missense variants, particularly those affecting the kinase domain, and their potential contribution to disease."
+      }
+    ],
+    "tesk1_reviews": [
+      {
+        "pmid": "39361252",
+        "pmcid": "PMC11663136",
+        "doi": "10.1002/bies.202400184",
+        "year": "2025",
+        "journal": null,
+        "title": "Regulation and signaling of the LIM domain kinases.",
+        "abstract": "The LIM domain kinases (LIMKs) are important actin cytoskeleton regulators. These proteins, LIMK1 and LIMK2, are nodes downstream of Rho GTPases and are the key enzymes that phosphorylate cofilin/actin depolymerization factors to regulate filament severing. They therefore perform an essential role in cascades that control actin depolymerization. Signaling of the LIMKs is carefully regulated by numerous inter- and intra-molecular mechanisms. In this review, we discuss recent findings that improve the understanding of LIM domain kinase regulation mechanisms. We also provide an up-to-date review of the role of the LIM domain kinases, their architectural features, how activity is impacted by other proteins, and the implications of these findings for human health and disease."
+      },
+      {
+        "pmid": "38189823",
+        "pmcid": "PMC10817367",
+        "doi": "10.18632/aging.205377",
+        "year": "2024",
+        "journal": null,
+        "title": "TBC1D1 represses glioma progression by altering the integrity of the cytoskeleton.",
+        "abstract": "<h4>Background</h4>Glioma is one of the most aggressive malignant brain tumors and is characterized by invasive growth and poor prognosis. TBC1D1, a member of the TBC family, is associated with the development of various malignancies. However, the role of TBC1D1 in glioma-genesis remains unclear.<h4>Methods</h4>The effect of TBC1D1 on the prognosis of glioma patients and related influencing factors were analyzed in the Chinese Glioma Genome Atlas (CGGA) and The Cancer Genome Atlas (TCGA) databases. Expression of TBC1D1 in glioma cell lines was detected by western blotting. Cell viability and proliferation were measured by EdU and Colony formation assays, respectively. Transwell and wound healing assays were performed to determine the cell migration and invasion capacities. Immunofluorescence was used to observe actin morphology in the cytoskeleton.<h4>Results</h4>We discovered that high TBC1D1 expression in gliomas led to poor prognosis. Downregulation of TBC1D1 in glioma cells significantly inhibited multiple important functions, such as proliferation, migration, and invasion. We further demonstrated that the tumor-inhibitory effect of TBC1D1 might occur through the P-LIMK/cofilin pathway, destroying the cytoskeletal structure and affecting the depolymerization of F-actin, thereby inhibiting glioma migration.<h4>Conclusion</h4>TBC1D1 affects the balance and integrity of the actin cytoskeleton via cofilin, thereby altering the morphology and aggressiveness of glioma cells. This study provides a new perspective on its role in tumorigenesis, thereby identifying a potential therapeutic target for the treatment of gliomas."
+      },
+      {
+        "pmid": "34639067",
+        "pmcid": "PMC8509315",
+        "doi": "10.3390/ijms221910727",
+        "year": "2021",
+        "journal": null,
+        "title": "Cofilin Signaling in the CNS Physiology and Neurodegeneration.",
+        "abstract": "All eukaryotic cells are composed of the cytoskeleton, which plays crucial roles in coordinating diverse cellular functions such as cell division, morphology, migration, macromolecular stabilization, and protein trafficking. The cytoskeleton consists of microtubules, intermediate filaments, and actin filaments. Cofilin, an actin-depolymerizing protein, is indispensable for regulating actin dynamics in the central nervous system (CNS) development and function. Cofilin activities are spatiotemporally orchestrated by numerous extra- and intra-cellular factors. Phosphorylation at Ser-3 by kinases attenuate cofilin's actin-binding activity. In contrast, dephosphorylation at Ser-3 enhances cofilin-induced actin depolymerization. Cofilin functions are also modulated by various binding partners or reactive oxygen species. Although the mechanism of cofilin-mediated actin dynamics has been known for decades, recent research works are unveiling the profound impacts of cofilin dysregulation in neurodegenerative pathophysiology. For instance, oxidative stress-induced increase in cofilin dephosphorylation is linked to the accumulation of tau tangles and amyloid-beta plaques in Alzheimer's disease. In Parkinson's disease, cofilin activation by silencing its upstream kinases increases \u03b1-synuclein-fibril entry into the cell. This review describes the molecular mechanism of cofilin-mediated actin dynamics and provides an overview of cofilin's importance in CNS physiology and pathophysiology."
+      },
+      {
+        "pmid": "34356188",
+        "pmcid": "PMC8303701",
+        "doi": "10.3390/brainsci11070954",
+        "year": "2021",
+        "journal": null,
+        "title": "Cofilin and Neurodegeneration: New Functions for an Old but Gold Protein.",
+        "abstract": "Cofilin is an actin-binding protein that plays a major role in the regulation of actin dynamics, an essential cellular process. This protein has emerged as a crucial molecule for functions of the nervous system including motility and guidance of the neuronal growth cone, dendritic spine organization, axonal branching, and synaptic signalling. Recently, other important functions in cell biology such as apoptosis or the control of mitochondrial function have been attributed to cofilin. Moreover, novel mechanisms of cofilin function regulation have also been described. The activity of cofilin is controlled by complex regulatory mechanisms, with phosphorylation being the most important, since the addition of a phosphate group to cofilin renders it inactive. Due to its participation in a wide variety of key processes in the cell, cofilin has been related to a great variety of pathologies, among which neurodegenerative diseases have attracted great interest. In this review, we summarized the functions of cofilin and its regulation, emphasizing how defects in these processes have been related to different neurodegenerative diseases."
+      },
+      {
+        "pmid": "33087446",
+        "pmcid": "PMC7864080",
+        "doi": "10.1074/jbc.ac120.014343",
+        "year": "2020",
+        "journal": null,
+        "title": "Pluripotency of embryonic stem cells lacking clathrin-mediated endocytosis cannot be rescued by restoring cellular stiffness.",
+        "abstract": "Mouse embryonic stem cells (mESCs) display unique mechanical properties, including low cellular stiffness in contrast to differentiated cells, which are stiffer. We have previously shown that mESCs lacking the clathrin heavy chain (<i>Cltc</i>), an essential component for clathrin-mediated endocytosis (CME), display a loss of pluripotency and an enhanced expression of differentiation markers. However, it is not known whether physical properties such as cellular stiffness also change upon loss of <i>Cltc</i>, similar to what is seen in differentiated cells, and if so, how these altered properties specifically impact pluripotency. Using atomic force microscopy (AFM), we demonstrate that mESCs lacking <i>Cltc</i> display higher Young's modulus, indicative of greater cellular stiffness, compared with WT mESCs. The increase in stiffness was accompanied by the presence of actin stress fibers and accumulation of the inactive, phosphorylated, actin-binding protein cofilin. Treatment of <i>Cltc</i> knockdown mESCs with actin polymerization inhibitors resulted in a decrease in the Young's modulus to values similar to those obtained with WT mESCs. However, a rescue in the expression profile of pluripotency factors was not obtained. Additionally, whereas WT mouse embryonic fibroblasts could be reprogrammed to a state of pluripotency, this was inhibited in the absence of <i>Cltc.</i> This indicates that the presence of active CME is essential for the pluripotency of embryonic stem cells. Additionally, whereas physical properties may serve as a simple readout of the cellular state, they may not always faithfully recapitulate the underlying molecular fate."
+      },
+      {
+        "pmid": "33324642",
+        "pmcid": "PMC7726191",
+        "doi": "10.3389/fcell.2020.584898",
+        "year": "2020",
+        "journal": null,
+        "title": "Role of Cofilin in Alzheimer's Disease.",
+        "abstract": "Alzheimer's disease (AD) is a degenerative neurological disease and has an inconspicuous onset and progressive development. Clinically, it is characterized by severe dementia manifestations, including memory impairment, aphasia, apraxia, loss of recognition, impairment of visual-spatial skills, executive dysfunction, and changes in personality and behavior. Its etiology is unknown to date. However, several cellular biological signatures of AD have been identified such as synaptic dysfunction, \u03b2-amyloid plaques, hyperphosphorylated tau, cofilin-actin rods, and Hirano bodies which are related to the actin cytoskeleton. Cofilin is one of the most affluent and common actin-binding proteins and plays a role in cell motility, migration, shape, and metabolism. They also play an important role in severing actin filament, nucleating, depolymerizing, and bundling activities. In this review, we summarize the structure of cofilins and their functional and regulating roles, focusing on the synaptic dysfunction, \u03b2-amyloid plaques, hyperphosphorylated tau, cofilin-actin rods, and Hirano bodies of AD."
+      }
+    ]
+  },
+  "ortholog_numbering": {
+    "HUMAN_TESK1": {
+      "acc": "Q15569",
+      "len": 626,
+      "vnpf_pos": 378,
+      "plug_seq": "VNPFSLREDLRGGKIKLLDTPS",
+      "1433_ser_pos": 437,
+      "1433_motif": "ARRCRSLPSSPEL",
+      "ptms_gt350": [
+        [
+          419,
+          "Required for interaction with YWHAB"
+        ],
+        [
+          423,
+          "Disordered"
+        ],
+        [
+          527,
+          "Required for interaction with SPRED1 and SPRY2. Required for TESK1-mediated dephosphorylation of SPRY2 and SPRY2 inhibition of ERK phosphorylation"
+        ],
+        [
+          527,
+          "Required for interaction with PARVA"
+        ],
+        [
+          529,
+          "Disordered"
+        ]
+      ]
+    },
+    "RAT_TESK1": {
+      "acc": "Q63572",
+      "len": 628,
+      "vnpf_pos": 378,
+      "plug_seq": "VNPFSLREDLRGGKIKLLDTPC",
+      "1433_ser_pos": 439,
+      "1433_motif": "VRRCRSLPSSPEL",
+      "ptms_gt350": [
+        [
+          421,
+          "Required for interaction with YWHAB"
+        ],
+        [
+          424,
+          "Disordered"
+        ],
+        [
+          529,
+          "Required for interaction with SPRED1 and SPRY2. Required for TESK1-mediated dephosphorylation of SPRY2 and SPRY2 inhibition of ERK phosphorylation"
+        ],
+        [
+          529,
+          "Required for interaction with PARVA"
+        ],
+        [
+          538,
+          "Disordered"
+        ],
+        [
+          439,
+          "Phosphoserine"
+        ],
+        [
+          439,
+          "Abolishes interaction with YWHAB."
+        ]
+      ]
+    },
+    "MOUSE_TESK1": {
+      "acc": "O70146",
+      "len": 627,
+      "vnpf_pos": 378,
+      "plug_seq": "VNPFSLREDLRGGKIKLLDTPC",
+      "1433_ser_pos": 439,
+      "1433_motif": "VRRCRSLPSSPEL",
+      "ptms_gt350": [
+        [
+          421,
+          "Required for interaction with YWHAB"
+        ],
+        [
+          436,
+          "Disordered"
+        ],
+        [
+          500,
+          "Disordered"
+        ],
+        [
+          528,
+          "Required for interaction with SPRED1 and SPRY2. Required for TESK1-mediated dephosphorylation of SPRY2 and SPRY2 inhibition of ERK phosphorylation"
+        ],
+        [
+          528,
+          "Required for interaction with PARVA"
+        ],
+        [
+          532,
+          "Disordered"
+        ]
+      ]
+    },
+    "HUMAN_TESK2": {
+      "acc": "Q96S53",
+      "len": 571,
+      "vnpf_pos": 399,
+      "plug_seq": "VNPFSARQDLMGGKIKFFDLPS",
+      "1433_ser_pos": 456,
+      "1433_motif": "IRRWRSLPGSPEF",
+      "ptms_gt350": [
+        [
+          521,
+          "Disordered"
+        ],
+        [
+          369,
+          "Phosphoserine"
+        ],
+        [
+          456,
+          "Phosphoserine"
+        ],
+        [
+          460,
+          "Phosphoserine"
+        ]
+      ]
+    },
+    "MOUSE_TESK2": {
+      "acc": "Q8VCT9",
+      "len": 570,
+      "vnpf_pos": 399,
+      "plug_seq": "VNPFSARQDLKGGKVKFFDLPS",
+      "1433_ser_pos": 456,
+      "1433_motif": "SRRWRSLPGSPEF",
+      "ptms_gt350": [
+        [
+          511,
+          "Disordered"
+        ],
+        [
+          369,
+          "Phosphoserine"
+        ],
+        [
+          456,
+          "Phosphoserine"
+        ],
+        [
+          460,
+          "Phosphoserine"
+        ]
+      ]
+    },
+    "RAT_TESK2": {
+      "acc": "Q924U5",
+      "len": 570,
+      "vnpf_pos": 399,
+      "plug_seq": "VNPFSARQDLKGGKVKFFDLPS",
+      "1433_ser_pos": 456,
+      "1433_motif": "SRRWRSLPGSPEF",
+      "ptms_gt350": [
+        [
+          513,
+          "Disordered"
+        ],
+        [
+          369,
+          "Phosphoserine"
+        ],
+        [
+          456,
+          "Phosphoserine"
+        ],
+        [
+          460,
+          "Phosphoserine"
+        ]
+      ]
+    }
+  },
+  "ensembl_isoforms": {
+    "TESK1": [
+      {
+        "id": "ENST00000336395",
+        "len_aa": 626,
+        "is_canonical": 1
+      },
+      {
+        "id": "ENST00000970553",
+        "len_aa": 603,
+        "is_canonical": 0
+      },
+      {
+        "id": "ENST00000970554",
+        "len_aa": 598,
+        "is_canonical": 0
+      },
+      {
+        "id": "ENST00000970555",
+        "len_aa": 642,
+        "is_canonical": 0
+      },
+      {
+        "id": "ENST00001018730",
+        "len_aa": 327,
+        "is_canonical": 0
+      },
+      {
+        "id": "ENST00001124540",
+        "len_aa": 382,
+        "is_canonical": 0
+      },
+      {
+        "id": "ENST00001136827",
+        "len_aa": 626,
+        "is_canonical": 0
+      }
+    ],
+    "TESK2": [
+      {
+        "id": "ENST00000372084",
+        "len_aa": 542,
+        "is_canonical": 0
+      },
+      {
+        "id": "ENST00000372086",
+        "len_aa": 571,
+        "is_canonical": 1
+      },
+      {
+        "id": "ENST00000873857",
+        "len_aa": 522,
+        "is_canonical": 0
+      },
+      {
+        "id": "ENST00000873858",
+        "len_aa": 522,
+        "is_canonical": 0
+      },
+      {
+        "id": "ENST00000873859",
+        "len_aa": 571,
+        "is_canonical": 0
+      },
+      {
+        "id": "ENST00000873860",
+        "len_aa": 571,
+        "is_canonical": 0
+      },
+      {
+        "id": "ENST00000873861",
+        "len_aa": 543,
+        "is_canonical": 0
+      },
+      {
+        "id": "ENST00000873862",
+        "len_aa": 571,
+        "is_canonical": 0
+      },
+      {
+        "id": "ENST00000873863",
+        "len_aa": 559,
+        "is_canonical": 0
+      },
+      {
+        "id": "ENST00000873864",
+        "len_aa": 617,
+        "is_canonical": 0
+      },
+      {
+        "id": "ENST00000937751",
+        "len_aa": 493,
+        "is_canonical": 0
+      },
+      {
+        "id": "ENST00000937752",
+        "len_aa": 571,
+        "is_canonical": 0
+      },
+      {
+        "id": "ENST00000937753",
+        "len_aa": 494,
+        "is_canonical": 0
+      },
+      {
+        "id": "ENST00000937754",
+        "len_aa": 617,
+        "is_canonical": 0
+      },
+      {
+        "id": "ENST00000937755",
+        "len_aa": 601,
+        "is_canonical": 0
+      },
+      {
+        "id": "ENST00000951681",
+        "len_aa": 571,
+        "is_canonical": 0
+      },
+      {
+        "id": "ENST00000951682",
+        "len_aa": 531,
+        "is_canonical": 0
+      },
+      {
+        "id": "ENST00000951683",
+        "len_aa": 571,
+        "is_canonical": 0
+      },
+      {
+        "id": "ENST00001055332",
+        "len_aa": 301,
+        "is_canonical": 0
+      },
+      {
+        "id": "ENST00001145783",
+        "len_aa": 571,
+        "is_canonical": 0
+      }
+    ]
+  }
+}

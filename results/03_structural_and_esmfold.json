@@ -1,0 +1,393 @@
+{
+  "nlobe_t1_t2_rmsd": 0.99,
+  "clobe_t1_t2_rmsd": 0.65,
+  "vnp_cleft_aligned_ca_dists": [
+    [
+      378,
+      "V",
+      399,
+      "V",
+      0.28
+    ],
+    [
+      379,
+      "N",
+      400,
+      "N",
+      0.2
+    ],
+    [
+      380,
+      "P",
+      401,
+      "P",
+      0.11
+    ],
+    [
+      381,
+      "F",
+      402,
+      "F",
+      0.33
+    ],
+    [
+      382,
+      "S",
+      403,
+      "S",
+      0.27
+    ],
+    [
+      383,
+      "L",
+      404,
+      "A",
+      0.67
+    ],
+    [
+      384,
+      "R",
+      405,
+      "R",
+      0.69
+    ],
+    [
+      385,
+      "E",
+      406,
+      "Q",
+      0.77
+    ],
+    [
+      386,
+      "D",
+      407,
+      "D",
+      0.98
+    ],
+    [
+      387,
+      "L",
+      408,
+      "L",
+      1.1
+    ],
+    [
+      388,
+      "R",
+      409,
+      "M",
+      1.77
+    ],
+    [
+      389,
+      "G",
+      410,
+      "G",
+      9.35
+    ],
+    [
+      390,
+      "G",
+      411,
+      "G",
+      10.23
+    ],
+    [
+      391,
+      "K",
+      412,
+      "K",
+      12.12
+    ],
+    [
+      392,
+      "I",
+      413,
+      "I",
+      7.29
+    ],
+    [
+      393,
+      "K",
+      414,
+      "K",
+      4.12
+    ],
+    [
+      394,
+      "L",
+      415,
+      "F",
+      3.81
+    ],
+    [
+      395,
+      "L",
+      416,
+      "F",
+      7.52
+    ],
+    [
+      396,
+      "D",
+      417,
+      "D",
+      15.0
+    ],
+    [
+      397,
+      "T",
+      418,
+      "L",
+      19.03
+    ]
+  ],
+  "bsa": {
+    "TESK1": {
+      "sasa_core": 13832.4,
+      "sasa_plug": 2849.3,
+      "sasa_complex": 14880.8,
+      "bsa_A2": 900.4,
+      "total_buried_A2": 1800.9
+    },
+    "TESK2": {
+      "sasa_core": 13612.8,
+      "sasa_plug": 2685.8,
+      "sasa_complex": 14635.0,
+      "bsa_A2": 831.8,
+      "total_buried_A2": 1663.6
+    }
+  },
+  "clobe_5hvk_rmsd": 1.82,
+  "cofilin_min_dist": 0.36,
+  "anp_mg_min_dist": 3.84,
+  "cofilin_clashed_residues": [
+    [
+      2,
+      "ALA"
+    ],
+    [
+      4,
+      "GLY"
+    ],
+    [
+      5,
+      "VAL"
+    ],
+    [
+      40,
+      "LEU"
+    ],
+    [
+      45,
+      "LYS"
+    ],
+    [
+      47,
+      "ILE"
+    ],
+    [
+      79,
+      "ASP"
+    ],
+    [
+      80,
+      "CYS"
+    ],
+    [
+      81,
+      "ARG"
+    ],
+    [
+      82,
+      "TYR"
+    ],
+    [
+      101,
+      "PHE"
+    ],
+    [
+      102,
+      "ILE"
+    ],
+    [
+      103,
+      "PHE"
+    ],
+    [
+      104,
+      "TRP"
+    ],
+    [
+      109,
+      "ALA"
+    ],
+    [
+      110,
+      "PRO"
+    ],
+    [
+      111,
+      "LEU"
+    ],
+    [
+      112,
+      "LYS"
+    ],
+    [
+      113,
+      "SER"
+    ],
+    [
+      114,
+      "LYS"
+    ],
+    [
+      115,
+      "MET"
+    ],
+    [
+      116,
+      "ILE"
+    ],
+    [
+      117,
+      "TYR"
+    ],
+    [
+      118,
+      "ALA"
+    ],
+    [
+      119,
+      "SER"
+    ],
+    [
+      120,
+      "SER"
+    ],
+    [
+      121,
+      "LYS"
+    ],
+    [
+      122,
+      "ASP"
+    ],
+    [
+      123,
+      "ALA"
+    ],
+    [
+      124,
+      "ILE"
+    ]
+  ],
+  "esmfold_tests": {
+    "Human_TESK1_trimmed": {
+      "len": 303,
+      "clobe_rmsd": 0.68,
+      "plug_mean_ca_dist_vs_af": 38.39,
+      "plug_min_ca_dist_vs_af": 31.08,
+      "plug_esm_plddt": 53.6,
+      "cleft_atom_contacts_lt38": 13
+    },
+    "Human_TESK2_trimmed_WT": {
+      "len": 303,
+      "clobe_rmsd": 0.58,
+      "plug_mean_ca_dist_vs_af": 42.33,
+      "plug_min_ca_dist_vs_af": 27.46,
+      "plug_esm_plddt": 53.4,
+      "cleft_atom_contacts_lt38": 2
+    },
+    "NegCtrl_TESK2_NFR_AAA": {
+      "len": 303,
+      "clobe_rmsd": 0.58,
+      "plug_mean_ca_dist_vs_af": 42.15,
+      "plug_min_ca_dist_vs_af": 23.92,
+      "plug_esm_plddt": 47.5,
+      "cleft_atom_contacts_lt38": 1
+    },
+    "SwitchCtrl_TESK2_S403D": {
+      "len": 303,
+      "clobe_rmsd": 0.57,
+      "plug_mean_ca_dist_vs_af": 40.12,
+      "plug_min_ca_dist_vs_af": 22.04,
+      "plug_esm_plddt": 56.5,
+      "cleft_atom_contacts_lt38": 4
+    },
+    "NegCtrl_LIMK1_core_TESK2_plug": {
+      "len": 308,
+      "clobe_rmsd": 3.36,
+      "plug_mean_ca_dist_vs_af": 39.93,
+      "plug_min_ca_dist_vs_af": 29.01,
+      "plug_esm_plddt": 63.2,
+      "cleft_atom_contacts_lt38": 0
+    },
+    "Zebrafish_TESK2": {
+      "len": 396,
+      "clobe_rmsd": 0.81,
+      "plug_mean_ca_dist_vs_af": 17.28,
+      "plug_min_ca_dist_vs_af": 3.25,
+      "plug_esm_plddt": 42.1,
+      "cleft_atom_contacts_lt38": 0
+    },
+    "Frog_TESK2": {
+      "len": 396,
+      "clobe_rmsd": 0.66,
+      "plug_mean_ca_dist_vs_af": 6.41,
+      "plug_min_ca_dist_vs_af": 1.13,
+      "plug_esm_plddt": 46.4,
+      "cleft_atom_contacts_lt38": 5
+    },
+    "Chicken_TESK1": {
+      "len": 391,
+      "clobe_rmsd": 0.51,
+      "plug_mean_ca_dist_vs_af": 16.28,
+      "plug_min_ca_dist_vs_af": 5.96,
+      "plug_esm_plddt": 47.5,
+      "cleft_atom_contacts_lt38": 4
+    },
+    "Human_TESK2_40_435_WT": {
+      "len": 396,
+      "clobe_rmsd": 0.26,
+      "plug_mean_ca_dist_vs_af": 7.09,
+      "plug_min_ca_dist_vs_af": 3.18,
+      "plug_esm_plddt": 42.8,
+      "cleft_atom_contacts_lt40": 1
+    },
+    "Human_TESK2_40_435_NFR_AAA": {
+      "len": 396,
+      "clobe_rmsd": 0.26,
+      "plug_mean_ca_dist_vs_af": 12.51,
+      "plug_min_ca_dist_vs_af": 7.2,
+      "plug_esm_plddt": 42.2,
+      "cleft_atom_contacts_lt40": 0
+    },
+    "Human_TESK2_40_435_S403D": {
+      "len": 396,
+      "clobe_rmsd": 0.26,
+      "plug_mean_ca_dist_vs_af": 7.77,
+      "plug_min_ca_dist_vs_af": 3.8,
+      "plug_esm_plddt": 42.2,
+      "cleft_atom_contacts_lt40": 15
+    },
+    "NegCtrl_LIMK1_natTESK2_plug": {
+      "len": 393,
+      "clobe_rmsd": 2.75,
+      "plug_mean_ca_dist_vs_af": 19.93,
+      "plug_min_ca_dist_vs_af": 11.62,
+      "plug_esm_plddt": 43.5,
+      "cleft_atom_contacts_lt40": 2
+    },
+    "Human_TESK1_45_420_WT": {
+      "len": 376,
+      "clobe_rmsd": 0.26,
+      "plug_mean_ca_dist_vs_af": 40.02,
+      "plug_min_ca_dist_vs_af": 26.54,
+      "plug_esm_plddt": 44.9,
+      "cleft_atom_contacts_lt40": 0
+    }
+  }
+}

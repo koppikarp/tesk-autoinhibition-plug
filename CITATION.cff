@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use this preprint, verified datasets, figure scripts, or MD analysis pipeline, please cite this work."
+type: dataset
+title: "A Conserved >550-Myr C-Terminal Pseudosubstrate Plug Autoinhibits Human TESK1 and TESK2 Kinases Ahead of 14-3-3beta Regulation"
+authors:
+  - family-names: Koppikar
+    given-names: Pratik
+    affiliation: "University of Cambridge"
+    email: "psk34@cam.ac.uk"
+    orcid: "https://orcid.org/0000-0001-5089-5584"
+date-released: "2026-12-09"
+version: "1.0.0"
+repository-code: "https://github.com/koppikarp/tesk-autoinhibition-plug"
+license: "MIT"
+keywords:
+  - TESK1
+  - TESK2
+  - LIMK1
+  - Cofilin
+  - pseudosubstrate autoinhibition
+  - 14-3-3beta
+  - molecular dynamics
+  - ESMFold
+  - gnomAD
+  - TCGA

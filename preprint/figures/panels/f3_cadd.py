@@ -1,0 +1,26 @@
+"""Figure 3, Panel C: Ensembl VEP CADD Phred peak across TESK1/2 plug vs flanks."""
+import json
+from style import PAL, RES_DIR
+
+
+def draw(fig):
+    vep = json.loads((RES_DIR / "04_genetics_vep_cancer_gtex.json").read_text())["vep"]
+    ax = fig.add_subplot(111)
+
+    ax.axvspan(-9.5, 9.5, color=PAL["red_lt"], zorder=0)
+    ax.axhline(20, color=PAL["gray"], ls="--", lw=0.8, zorder=1)
+
+    for gene, prng, col in [("TESK1", (378, 396), PAL["blue"]), ("TESK2", (399, 417), PAL["orange"])]:
+        ctr = 0.5 * (prng[0] + prng[1])
+        pts = [p for p in vep[gene]["points"] if p.get("cadd") is not None]
+        xs = [p["pos"] - ctr for p in pts]
+        ys = [p["cadd"] for p in pts]
+        lbl = f"{gene} ($p = {vep[gene]['p_cadd']:.1e}$)"
+        ax.scatter(xs, ys, s=11, color=col, alpha=0.72, edgecolors="none", label=lbl, zorder=2)
+
+    ax.set_xlim(-60, 66)
+    ax.set_ylim(0, 40)
+    ax.set_xlabel("Residue offset from plug center (aa)", fontsize=7.5)
+    ax.set_ylabel("CADD Phred score", fontsize=7.5)
+    ax.set_title("VEP CADD Phred peak over plug core", fontsize=8.0, fontweight="bold", pad=5)
+    ax.legend(loc="lower left", frameon=False, fontsize=6.6, markerscale=1.2)

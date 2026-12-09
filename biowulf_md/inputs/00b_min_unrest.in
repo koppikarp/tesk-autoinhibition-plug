@@ -1,0 +1,7 @@
+Minimization stage 2: unrestrained relaxation (2500 steps)
+&cntrl
+  imin=1, maxcyc=2500, ncyc=1000,
+  ntb=1, cut=10.0,
+  ntr=0,
+  ntpr=500, ntxo=2
+/

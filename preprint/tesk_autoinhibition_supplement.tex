@@ -1,0 +1,315 @@
+\documentclass[10pt,letterpaper]{article}
+
+% ============================================================================
+% Supplementary Information — Unified Helvetica + Menlo Typography
+% ============================================================================
+\usepackage[letterpaper,left=0.65in,right=0.65in,top=0.72in,bottom=0.72in,headheight=19pt]{geometry}
+\usepackage{fontspec}
+\usepackage{amsmath,amssymb}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{longtable}
+\usepackage{array}
+\usepackage{xcolor}
+\usepackage{titlesec}
+\usepackage{fancyhdr}
+\usepackage{lastpage}
+\usepackage[hidelinks]{hyperref}
+\urlstyle{same}
+
+\setmainfont{Helvetica}[
+  Scale=0.92,
+  BoldFont={Helvetica Bold},
+  ItalicFont={Helvetica Oblique},
+  BoldItalicFont={Helvetica Bold Oblique}
+]
+\setsansfont{Helvetica}[Scale=0.92]
+\setmonofont{Menlo}[Scale=0.80]
+
+\linespread{1.08}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{4pt}
+\setlength{\emergencystretch}{3em}
+\definecolor{RuleGray}{HTML}{BDBDBD}
+\color{black}
+
+\titleformat{\section}
+  {\fontsize{11.5}{14}\selectfont\bfseries\color{black}}
+  {}{0pt}{}
+  [\vspace{-3pt}\textcolor{RuleGray}{\rule{\textwidth}{0.5pt}}]
+\titlespacing*{\section}{0pt}{12pt}{6pt}
+
+\pagestyle{fancy}
+\fancyhf{}
+\renewcommand{\headrulewidth}{0.4pt}
+\renewcommand{\headrule}{\hbox to\headwidth{\color{RuleGray}\leaders\hrule height \headrulewidth\hfill}}
+\fancyhead[L]{\footnotesize\color{black}Koppikar (2026) \textbar\ Supplementary Information: Human \textit{TESK1}/\textit{TESK2} C-terminal autoinhibitory plug}
+\fancyhead[R]{\footnotesize\color{black}Supplementary Information}
+\fancyfoot[C]{\footnotesize\color{black}S\thepage\ / S\pageref{LastPage}}
+
+\newcommand{\gene}[1]{\textit{#1}}
+\newcommand{\spname}[1]{\textit{#1}}
+
+\begin{document}
+
+\noindent{\fontsize{13.5}{17}\selectfont\bfseries\color{black}\raggedright
+Supplementary Information\\[3pt]
+A Conserved \textgreater{}550-Myr C-Terminal Pseudosubstrate Plug Autoinhibits Human \gene{TESK1} and \gene{TESK2} Upstream of the 14-3-3β Switch\par}
+\vspace{4pt}
+\noindent{\small Pratik Koppikar\textsuperscript{1,*} \;\textbar\; \textsuperscript{1}University of Cambridge, Cambridge, United Kingdom \;\textbar\; \href{mailto:psk34@cam.ac.uk}{psk34@cam.ac.uk} \;\textbar\; ORCID: \href{https://orcid.org/0000-0001-5089-5584}{0000-0001-5089-5584}\par}
+\vspace{3pt}
+\noindent{\color{RuleGray}\rule{\textwidth}{0.7pt}}
+
+\section*{Contents}
+\begin{itemize}
+  \item \textbf{Supplementary Table S1:} Cross-species residue numbering reconciliation, C-terminal PTM sites, and Ensembl plug-truncating isoforms.
+  \item \textbf{Supplementary Table S2:} Ortholog motif prevalence across 2,924 UniProt sequences (S2a), 100-vertebrate domain conservation (S2b), and switched TESK-vs-LIMK SDR anchors (S2c).
+  \item \textbf{Supplementary Table S3:} Atomic plug--cleft contacts, Shrake--Rupley BSA, \texttt{5HVK} Cofilin-1 steric clashes (S3a), and single-sequence ESMFold validation across 13 constructs (S3b).
+  \item \textbf{Supplementary Table S4:} Regional gnomAD v4 constraint in \gene{TESK1}, \gene{TESK2}, \gene{LIMK1}, and \gene{LIMK2} (S4a), Ensembl VEP statistics (S4b), and TCGA PanCan somatic catalog (S4c).
+  \item \textbf{Supplementary Table S5:} GTEx v8 54-tissue pathway co-expression and Human Protein Atlas annotations.
+  \item \textbf{Supplementary Table S6:} OpenMM \texttt{ff14SB} + \texttt{GBn2} single-trajectory MM-GBSA mutational scan (S6a), AlphaFold 3 Server JSON suite, and Biowulf 4.5\,$\mu$s explicit-solvent MD run matrix (S6b).
+  \item \textbf{Supplementary Note S1:} Extended atomic contacts, occluded Cofilin-1 residue list, and methodological scope notes.
+\end{itemize}
+
+\section*{Supplementary Table S1: Cross-Species Numbering, PTMs, and Ensembl Isoforms}
+{\scriptsize\setlength{\tabcolsep}{4.0pt}\renewcommand{\arraystretch}{1.12}
+\begin{longtable}{@{}llllll@{}}
+\toprule
+Protein & UniProt & Length & Plug Coordinates \& Sequence & 14-3-3$\beta$ Site & Plug-Truncating Isoforms / Notes \\
+\midrule
+\endhead
+Human \gene{TESK1} & \texttt{Q15569} & 626\,aa & \texttt{378-VNPFSLREDLRGGKIKLLDTPS-399} & \texttt{Ser437} (\texttt{ARRCRSLPSSPEL}) & \texttt{ENST00001018730} (327\,aa), \texttt{ENST00001124540} (382\,aa) \\
+Rat \gene{TESK1} & \texttt{Q63572} & 628\,aa & \texttt{378-VNPFSLREDLRGGKIKLLDTPC-399} & \texttt{Ser439} (\texttt{VRRCRSLPSSPEL}) & Toshima \textit{et al.} (2001) 14-3-3$\beta$ pSer439; SPRED1 at 529 \\
+Mouse \gene{TESK1} & \texttt{O70146} & 627\,aa & \texttt{378-VNPFSLREDLRGGKIKLLDTPC-399} & \texttt{Ser439} (\texttt{VRRCRSLPSSPEL}) & Identical core and plug spacing to rat \\
+Human \gene{TESK2} & \texttt{Q96S53} & 571\,aa & \texttt{399-VNPFSARQDLMGGKIKFFDLPS-420} & \texttt{Ser456} (\texttt{IRRWRSLPGSPEF}) & \texttt{ENST00001055332} (301\,aa); pSer369, pSer456, pSer460 \\
+Mouse \gene{TESK2} & \texttt{Q8VCT9} & 570\,aa & \texttt{399-VNPFSARQDLKGGKVKFFDLPS-420} & \texttt{Ser456} (\texttt{SRRWRSLPGSPEF}) & pSer369, pSer456, pSer460 annotated in UniProt \\
+Rat \gene{TESK2} & \texttt{Q924U5} & 570\,aa & \texttt{399-VNPFSARQDLKGGKVKFFDLPS-420} & \texttt{Ser456} (\texttt{SRRWRSLPGSPEF}) & pSer369, pSer456, pSer460 annotated in UniProt \\
+\bottomrule
+\end{longtable}
+}
+
+\section*{Supplementary Table S2: Metazoan Ortholog Prevalence, 100-Vertebrate Identity, and SDR Anchors}
+{\scriptsize\setlength{\tabcolsep}{4.5pt}\renewcommand{\arraystretch}{1.12}
+\begin{longtable}{@{}lrrrr@{}}
+\toprule
+\multicolumn{5}{@{}l}{\textbf{S2a. UniProt Metazoan Ortholog Motif Census ($n = 2,924$ total sequences)}} \\
+\midrule
+Lineage Cohort & Total ($n$) & Has \texttt{V[NS]P[FY]} Plug & Has 14-3-3 \texttt{RxxSxP} & Has Both Motifs \\
+\midrule
+\gene{TESK1} & 496 & 445 (89.7\%) & 160 (32.3\%)* & 150 (30.2\%) \\
+\gene{TESK2} & 697 & 464 (66.6\%) & 598 (85.8\%) & 440 (63.1\%) \\
+\gene{LIMK1} & 625 & 1 (0.2\%) & 1 (0.2\%) & 0 (0.0\%) \\
+\gene{LIMK2} & 1,039 & 0 (0.0\%) & 0 (0.0\%) & 0 (0.0\%) \\
+Invertebrate TESK (\texttt{INV\_TESK}) & 67 & 8 (11.9\%) & 1 (1.5\%) & 0 (0.0\%) \\
+\bottomrule
+\end{longtable}
+\noindent{\scriptsize *Strict regex \texttt{R.\{1,3\}RSLP}; lancelet \spname{Branchiostoma lanceolatum} (\texttt{A0A8J9YXQ4}, 664\,aa) contains \texttt{HRDLTSK} and \texttt{348-TAVNPFSTIEHLKGGRTKLLDNPS-371} without the 14-3-3 site.\par}
+}
+
+\vspace{4pt}
+{\scriptsize\setlength{\tabcolsep}{4.5pt}\renewcommand{\arraystretch}{1.12}
+\begin{longtable}{@{}llrrr@{}}
+\toprule
+\multicolumn{5}{@{}l}{\textbf{S2b. 100-Vertebrate Region-Level Conservation vs Neutral 4D Synonymous Baseline}} \\
+\midrule
+Gene / Region & Span (aa) & Non-Mammalian AA Identity & Fish AA Identity & Non-Mammalian 4D Synonymous Identity \\
+\midrule
+\gene{TESK1} Core & 55--315 & 0.764 & 0.724 & 0.408 \\
+\gene{TESK1} Linker & 320--375 & 0.387 & 0.258 & 0.406 \\
+\gene{TESK1} Plug & 378--396 & 0.789 & 0.796 & 0.353 \\
+\gene{TESK1} Spacer & 397--432 & 0.394 & 0.353 & 0.434 \\
+\gene{TESK1} 14-3-3 & 433--445 & 0.772 & 0.772 & 0.474 \\
+\gene{TESK1} ProTail & 446--626 & 0.413 & 0.299 & 0.452 \\
+\midrule
+\gene{TESK2} Core & 49--309 & 0.883 & 0.772 & 0.386 \\
+\gene{TESK2} Linker & 315--396 & 0.618 & 0.565 & 0.278 \\
+\gene{TESK2} Plug & 399--417 & 0.834 & 0.769 & 0.288 \\
+\gene{TESK2} Spacer & 418--451 & 0.540 & 0.450 & 0.393 \\
+\gene{TESK2} 14-3-3 & 452--464 & 0.615 & 0.440 & 0.251 \\
+\gene{TESK2} ProTail & 465--571 & 0.445 & 0.423 & 0.423 \\
+\bottomrule
+\end{longtable}
+}
+
+\vspace{4pt}
+{\scriptsize\setlength{\tabcolsep}{4.0pt}\renewcommand{\arraystretch}{1.12}
+\begin{longtable}{@{}llllrr@{}}
+\toprule
+\multicolumn{6}{@{}l}{\textbf{S2c. Four 100\%-Switched TESK-vs-LIMK SDR Anchors ($\le 5.0$\,{\AA} from Plug; Global Fisher $p = 0.956$, $\text{OR} = 0.466$)}} \\
+\midrule
+\gene{TESK1} / \gene{TESK2} Pos & \gene{LIMK1} / \gene{LIMK2} Pos & TESK Consensus (Freq) & LIMK Consensus (Freq) & JSD & Min Dist to Plug ({\AA}) \\
+\midrule
+\texttt{K179} / \texttt{K180} & \texttt{H464} / \texttt{H455} & \texttt{K} (1.000) & \texttt{H} (0.979) & 1.000 & 2.61 \\
+\texttt{S220} / \texttt{S219} & \texttt{N512} / \texttt{N509} & \texttt{S} (0.995) & \texttt{N} (1.000) & 1.000 & 2.67 \\
+\texttt{D270} / \texttt{D269} & \texttt{N562} / \texttt{N559} & \texttt{D} (0.984) & \texttt{N} (0.995) & 0.953 & 2.72 \\
+\texttt{R230} / \texttt{R229} & \texttt{N522} / \texttt{N519} & \texttt{R} (0.990) & \texttt{N} (0.913) & 0.977 & 4.12 \\
+\bottomrule
+\end{longtable}
+}
+
+\section*{Supplementary Table S3: Structural Superposition, BSA, and Single-Sequence ESMFold Benchmark}
+{\scriptsize\setlength{\tabcolsep}{4.0pt}\renewcommand{\arraystretch}{1.12}
+\begin{longtable}{@{}llrrrrr@{}}
+\toprule
+\multicolumn{7}{@{}l}{\textbf{S3b. Zero-MSA Single-Sequence ESMFold Validation (Natural Linker Preserved Unless Noted)}} \\
+\midrule
+Construct & Length (aa) & C-Lobe RMSD ({\AA}) & Mean Plug C$\alpha$ Dist ({\AA}) & Min Plug C$\alpha$ Dist ({\AA}) & Plug pLDDT & Contacts ($<4.0/3.8$\,{\AA}) \\
+\midrule
+\texttt{Frog\_TESK2} (nat linker) & 396 & 0.66 & 6.41 & 1.13 & 46.4 & 5 ($<3.8$\,{\AA}) \\
+\texttt{Human\_TESK2\_40\_435\_WT} (nat linker) & 396 & 0.26 & 7.09 & 3.18 & 42.8 & 1 ($<4.0$\,{\AA}) \\
+\texttt{Human\_TESK2\_40\_435\_S403D} (nat linker) & 396 & 0.26 & 7.77 & 3.80 & 42.2 & 15 ($<4.0$\,{\AA}) \\
+\texttt{Human\_TESK2\_40\_435\_NFR\_AAA} (nat linker) & 396 & 0.26 & 12.51 & 7.20 & 42.2 & 0 ($<4.0$\,{\AA}) \\
+\texttt{NegCtrl\_LIMK1\_natTESK2\_plug} (nat linker) & 393 & 2.75 & 19.93 & 11.62 & 43.5 & 2 ($<4.0$\,{\AA}) \\
+\texttt{Chicken\_TESK1} (nat linker) & 391 & 0.51 & 16.28 & 5.96 & 47.5 & 4 ($<3.8$\,{\AA}) \\
+\texttt{Zebrafish\_TESK2} (nat linker) & 396 & 0.81 & 17.28 & 3.25 & 42.1 & 0 ($<3.8$\,{\AA}) \\
+\texttt{Human\_TESK1\_45\_420\_WT} (nat linker) & 376 & 0.26 & 40.02 & 26.54 & 44.9 & 0 ($<4.0$\,{\AA}) \\
+\texttt{Human\_TESK1\_trimmed} (\texttt{GGSGGSGG}) & 303 & 0.68 & 38.39 & 31.08 & 53.6 & 13 ($<3.8$\,{\AA}) \\
+\texttt{Human\_TESK2\_trimmed\_WT} (\texttt{GGSGGSGG}) & 303 & 0.58 & 42.33 & 27.46 & 53.4 & 2 ($<3.8$\,{\AA}) \\
+\texttt{NegCtrl\_TESK2\_NFR\_AAA} (\texttt{GGSGGSGG}) & 303 & 0.58 & 42.15 & 23.92 & 47.5 & 1 ($<3.8$\,{\AA}) \\
+\texttt{SwitchCtrl\_TESK2\_S403D} (\texttt{GGSGGSGG}) & 303 & 0.57 & 40.12 & 22.04 & 56.5 & 4 ($<3.8$\,{\AA}) \\
+\texttt{NegCtrl\_LIMK1\_core\_TESK2\_plug} (\texttt{GGSGGSGG}) & 308 & 3.36 & 39.93 & 29.01 & 63.2 & 0 ($<3.8$\,{\AA}) \\
+\bottomrule
+\end{longtable}
+\noindent{\scriptsize Rigid C-lobe RMSD (excluding activation loop 188--218) between \gene{TESK1} and \gene{TESK2} = 0.65\,{\AA} (96 identical residues; N-lobe RMSD = 0.99\,{\AA}, 79\,aa). Shrake--Rupley BSA: \gene{TESK1} = 900.4\,{\AA}$^2$ (1,800.9\,{\AA}$^2$ total); \gene{TESK2} = 831.8\,{\AA}$^2$ (1,663.6\,{\AA}$^2$ total). \texttt{5HVK} (\gene{LIMK1} D460N--\gene{Cofilin-1}) rigid C-lobe RMSD to \gene{TESK1} = 1.82\,{\AA} (75 identical residues); 30 \gene{Cofilin-1} residues occluded $<2.5$\,{\AA} (min 0.36\,{\AA}); \texttt{5HVK} \texttt{ANP}+Mg min distance = 3.84\,{\AA}.\par}
+}
+
+\section*{Supplementary Table S4: Human Population Constraint (gnomAD v4), VEP, and TCGA Somatic Catalog}
+{\scriptsize\setlength{\tabcolsep}{3.8pt}\renewcommand{\arraystretch}{1.12}
+\begin{longtable}{@{}llrrrrrrl@{}}
+\toprule
+\multicolumn{9}{@{}l}{\textbf{S4a. Confounder-Controlled gnomAD v4 Regional Constraint Across \gene{TESK1}, \gene{TESK2}, \gene{LIMK1}, and \gene{LIMK2}}} \\
+\midrule
+Gene (pLI / oe\_lof) & Region (Span) & $L$ & Mis & Syn & Mis/Syn & 0-Mis Frac & Mean AC & Contrast vs Plug \\
+\midrule
+\gene{TESK1} (0.999 / 0.30) & Core (55--315) & 261 & 265 & 148 & 1.79 & 0.322 (84/261) & 5.62 & — \\
+& Linker (320--375) & 56 & 91 & 26 & 3.50 & 0.125 (7/56) & 28.07 & MW-U $p = 7.50 \times 10^{-3}$; Fisher $p = 9.17 \times 10^{-3}$ \\
+& \textbf{Plug (378--396)} & \textbf{19} & \textbf{19} & \textbf{7} & \textbf{2.71} & \textbf{0.421 (8/19)} & \textbf{3.79} & \textbf{Median AC = 1.0} \\
+& Spacer (397--432) & 36 & 34 & 20 & 1.70 & 0.333 (12/36) & 13.61 & — \\
+& 14-3-3 (433--445) & 13 & 16 & 12 & 1.33 & 0.462 (6/13) & 56.31 & — \\
+& ProTail (446--626) & 181 & 276 & 109 & 2.53 & 0.171 (31/181) & 165.28 & MW-U $p = 2.46 \times 10^{-2}$ \\
+\midrule
+\gene{TESK2} (2.0e-9 / 0.68) & Core (49--309) & 261 & 285 & 121 & 2.36 & 0.318 (83/261) & 18.20 & — \\
+& Linker (315--396) & 82 & 112 & 41 & 2.73 & 0.232 (19/82) & 42.40 & MW-U $p = 4.75 \times 10^{-3}$; Fisher $p = 1.35 \times 10^{-2}$ \\
+& \textbf{Plug (399--417)} & \textbf{19} & \textbf{14} & \textbf{4} & \textbf{3.50} & \textbf{0.526 (10/19)} & \textbf{3.00} & \textbf{Median AC = 0.0 (F402/K414 AC = 0)} \\
+& Spacer (418--451) & 34 & 51 & 20 & 2.55 & 0.147 (5/34) & 12.60 & — \\
+& 14-3-3 (452--464) & 13 & 22 & 8 & 2.75 & 0.154 (2/13) & 8496.5 & — \\
+& ProTail (465--571) & 107 & 134 & 58 & 2.31 & 0.262 (28/107) & 33.20 & MW-U $p = 1.27 \times 10^{-2}$ \\
+\midrule
+\gene{LIMK1} (1.000 / 0.27) & Core (339--604) & 266 & 281 & 165 & 1.70 & 0.331 (88/266) & 13.21 & — \\
+& Tail (605--647) & 43 & 49 & 27 & 1.81 & 0.302 (13/43) & 46.00 & No C-terminal plug \\
+\gene{LIMK2} (0.003 / 0.46) & Core (331--608) & 278 & 334 & 190 & 1.76 & 0.313 (87/278) & 33.37 & — \\
+& Tail (609--638) & 30 & 104 & 44 & 2.36 & 0.033 (1/30) & 39.03 & No C-terminal plug \\
+\bottomrule
+\end{longtable}
+}
+
+\vspace{4pt}
+{\scriptsize\setlength{\tabcolsep}{4.0pt}\renewcommand{\arraystretch}{1.12}
+\begin{longtable}{@{}llllll@{}}
+\toprule
+\multicolumn{6}{@{}l}{\textbf{S4b. Ensembl VEP Deleteriousness ($n = 176$ \gene{TESK1}, $n = 198$ \gene{TESK2} missense variants) \& TCGA Somatic Hits}} \\
+\midrule
+Gene & REVEL Plug vs Flank & CADD Plug vs Flank & TCGA Total & Somatic Variants Inside Plug & C-Terminal Truncations Removing Plug \\
+\midrule
+\gene{TESK1} & 0.290 vs 0.114 ($p = 3.48\times 10^{-8}$) & 25.59 vs 17.70 ($p = 1.05\times 10^{-6}$) & 86 & \texttt{R384W} (\texttt{STAD}, \texttt{UCEC}), \texttt{L387I} (\texttt{UCEC}), & \texttt{N370Tfs*6} (\texttt{COADREAD}, \texttt{STAD}), \\
+& & & & \texttt{R388S} (\texttt{SKCM}), \texttt{R388G} (\texttt{UCEC}) & \texttt{R377*} (\texttt{UCEC}) \\
+\gene{TESK2} & 0.440 vs 0.218 ($p = 1.32\times 10^{-4}$) & 24.2 vs 17.7 ($p = 4.18\times 10^{-5}$) & 111 & \texttt{R405H} (\texttt{LUSC}), \texttt{G411S} (\texttt{COADREAD}), & \texttt{H353Tfs*28} (\texttt{BRCA}), \texttt{G436*} (\texttt{SKCM}), \\
+& & & & \texttt{K412Qfs*6} (\texttt{BRCA}) & \texttt{K412Qfs*6} (\texttt{BRCA}) \\
+\bottomrule
+\end{longtable}
+}
+
+\section*{Supplementary Table S5: GTEx v8 54-Tissue Co-Expression (log2[1+TPM]) and HPA Localization}
+{\scriptsize\setlength{\tabcolsep}{4.0pt}\renewcommand{\arraystretch}{1.12}
+\begin{longtable}{@{}lrrrrrrrrrr@{}}
+\toprule
+Gene & \gene{TESK1}/\gene{2} & \gene{CFL1} & \gene{CFL2} & \gene{YWHAB} & \gene{YWHAE} & \gene{YWHAG} & \gene{SPRED1} & \gene{PARVA} & \gene{LIMK1} & \gene{LIMK2} \\
+\midrule
+\gene{TESK1} & 0.467 & 0.361 & 0.468 & 0.461 & 0.172 & 0.204 & 0.531 & 0.599 & 0.149 & 0.253 \\
+\gene{TESK2} & 0.467 & 0.376 & $-$0.102 & 0.303 & 0.073 & $-$0.135 & 0.139 & 0.089 & 0.167 & 0.743 \\
+\bottomrule
+\end{longtable}
+\noindent{\scriptsize Human Protein Atlas annotations: \gene{TESK2} primary subcellular compartment = \texttt{Nucleoplasm} (low RNA tissue specificity); \gene{TESK1} low RNA tissue specificity.\par}
+}
+
+\section*{Supplementary Table S6: OpenMM MM-GBSA Mutational Scan, AF3 Suite, and Biowulf GPU MD Protocol}
+{\scriptsize\setlength{\tabcolsep}{4.0pt}\renewcommand{\arraystretch}{1.12}
+\begin{longtable}{@{}lrrlrrl@{}}
+\toprule
+\multicolumn{7}{@{}l}{\textbf{S6a. OpenMM AMBER \texttt{ff14SB} + \texttt{GBn2} Single-Trajectory MM-GBSA (\gene{TESK2} 165--285 + 397--420; \gene{TESK1} 164--286 + 376--399)}} \\
+\midrule
+\gene{TESK2} Variant & $\Delta E_{\text{bind}}$ (kcal/mol) & $\Delta\Delta G$ & \gene{TESK1} Variant & $\Delta E_{\text{bind}}$ (kcal/mol) & $\Delta\Delta G$ & Mechanistic Class \\
+\midrule
+WT & $-$60.92 & 0.00 & WT & $-$61.39 & 0.00 & Wild-type autoinhibited \\
+\texttt{N400A} & $-$58.61 & $+$2.31 & \texttt{N379A} & $-$55.93 & $+$5.45 & Cleft H-bond anchor \\
+\texttt{F402A} & $-$53.39 & $+$7.53 & \texttt{F381A} & $-$50.75 & $+$10.64 & Deep hydrophobic anchor \\
+\texttt{R405A} & $-$58.59 & $+$2.33 & \texttt{R384A} & $-$58.19 & $+$3.20 & Leu228/229 backbone lock \\
+\texttt{K414A} & $-$61.69 & $-$0.77 & \texttt{D396A} & $-$58.39 & $+$3.00 & Catalytic triad interaction \\
+\texttt{Triple NFR$\rightarrow$AAA} & $-$44.54 & $+$16.38 & \texttt{Triple NFR$\rightarrow$AAA} & $-$42.83 & $+$18.56 & Primary triple-Ala release \\
+\texttt{S403D} & $-$62.42 & $-$1.50 & \texttt{S382D} & $-$59.68 & $+$1.71 & Phosphomimetic (static GBn2) \\
+\texttt{A404V} (\texttt{gnomAD AC=10}) & $-$63.44 & $-$2.52 & \texttt{V378I} (\texttt{gnomAD AC=1}) & $-$62.05 & $-$0.67 & Benign population control \\
+\texttt{T397A} & $-$62.73 & $-$1.81 & \texttt{T376A} & $-$61.45 & $-$0.06 & Inert flanking control \\
+\bottomrule
+\end{longtable}
+}
+
+\vspace{4pt}
+{\scriptsize\setlength{\tabcolsep}{3.5pt}\renewcommand{\arraystretch}{1.12}
+\begin{longtable}{@{}lrrrrrrrrrr@{}}
+\toprule
+\multicolumn{11}{@{}l}{\textbf{S6b. 4.5\,$\mu$s Biowulf Explicit-Solvent AMBER MD Summary ($6 \times 3 \times 250\,\mathrm{ns}$; Equilibrated Window 50--250\,ns)}} \\
+\midrule
+System & Plug RMSD ({\AA}) & Bound $<4$\,{\AA} & H-bonds & N-RMSF & C-RMSF & VDW & EEL & EGB & TOTAL $\Delta G$ & Drift (0--50 / 50--150 / 150--250\,ns) \\
+\midrule
+\texttt{T2\_WT} & 2.96 $\pm$ 0.27 & 92.9\% & 8.34 & 1.95 & 1.04 & $-$95.0 & $-$751.6 & $+$795.4 & $-$65.0 $\pm$ 6.4 & 2.39 / 3.25 / 2.67\,{\AA} \\
+\texttt{T2\_A404V} & 2.47 $\pm$ 0.25 & 99.6\% & 7.66 & 1.66 & 0.98 & $-$96.1 & $-$766.6 & $+$810.6 & $-$65.8 $\pm$ 6.4 & 2.27 / 2.51 / 2.43\,{\AA} \\
+\texttt{T2\_F402A} & 4.04 $\pm$ 1.92 & 68.8\% & 8.10 & 2.52 & 1.64 & $-$94.1 & $-$720.1 & $+$762.4 & $-$65.4 $\pm$ 12.7 & 2.76 / 3.54 / 4.55\,{\AA} \\
+\texttt{T2\_NFR\_AAA} & 5.44 $\pm$ 0.86 & 11.5\% & 7.93 & 3.17 & 1.44 & $-$97.9 & $-$543.2 & $+$592.9 & $-$62.2 $\pm$ 8.6 & 4.15 / 5.11 / 5.77\,{\AA} \\
+\texttt{T1\_WT} & 6.27 $\pm$ 0.99 & 0.8\% & 5.64 & 2.95 & 3.40 & $-$67.4 & $-$375.9 & $+$403.2 & $-$49.8 $\pm$ 18.8 & 5.15 / 6.53 / 6.01\,{\AA} \\
+\texttt{T1\_R384W} & 4.83 $\pm$ 0.47 & 17.3\% & 5.68 & 2.49 & 3.17 & $-$78.4 & $-$297.4 & $+$334.3 & $-$52.6 $\pm$ 3.7 & 5.28 / 4.88 / 4.77\,{\AA} \\
+\bottomrule
+\end{longtable}
+\noindent{\scriptsize Welch two-sample $t$-tests: \texttt{T2\_WT} vs \texttt{T2\_NFR\_AAA} plug RMSD $p = 0.0286$ and bound $<4$\,{\AA} $p = 3.18 \times 10^{-4}$; combined controls (\texttt{T2\_WT} + \texttt{T2\_A404V}) vs \texttt{T2\_NFR\_AAA} RMSD $p = 0.0239$ and bound $<4$\,{\AA} $p = 4.70 \times 10^{-4}$; \texttt{T2\_WT} vs \texttt{T1\_WT} RMSD $p = 0.0221$; \texttt{T1\_WT} vs \texttt{T1\_R384W} RMSD $p = 0.111$.\par}
+}
+
+\vspace{4pt}
+{\scriptsize\setlength{\tabcolsep}{3.5pt}\renewcommand{\arraystretch}{1.12}
+\begin{longtable}{@{}lrrrrrrr@{}}
+\toprule
+\multicolumn{8}{@{}l}{\textbf{S6c. Individual 250\,ns Trajectory Replicate Metrics (50--250\,ns Equilibrated Window; 500 MM/GBSA Frames/Replicate)}} \\
+\midrule
+Replicate & Core RMSD ({\AA}) & Plug RMSD ({\AA}) & Max RMSD ({\AA}) & Bound $<4$\,{\AA} & Plug--Cleft COM ({\AA}) & H-Bonds & MM/GBSA $\Delta G$ (kcal/mol) \\
+\midrule
+\endhead
+\texttt{T2\_WT} rep1 & 1.27 & 2.90 $\pm$ 0.45 & 4.69 & 98.4\% & 8.04 & 7.40 & $-$64.51 $\pm$ 9.37 \\
+\texttt{T2\_WT} rep2 & 1.64 & 2.72 $\pm$ 0.64 & 4.89 & 97.3\% & 7.71 & 10.06 & $-$71.59 $\pm$ 8.18 \\
+\texttt{T2\_WT} rep3 & 1.20 & 3.25 $\pm$ 0.92 & 6.94 & 83.1\% & 8.23 & 7.56 & $-$58.90 $\pm$ 10.14 \\
+\texttt{T2\_A404V} rep1 & 1.31 & 2.69 $\pm$ 0.38 & 4.85 & 99.5\% & 7.72 & 6.30 & $-$58.62 $\pm$ 6.75 \\
+\texttt{T2\_A404V} rep2 & 1.27 & 2.54 $\pm$ 0.48 & 4.88 & 99.2\% & 7.59 & 8.03 & $-$70.70 $\pm$ 10.00 \\
+\texttt{T2\_A404V} rep3 & 1.35 & 2.20 $\pm$ 0.39 & 3.62 & 100.0\% & 7.67 & 8.63 & $-$68.10 $\pm$ 7.74 \\
+\texttt{T2\_F402A} rep1 & 1.46 & 2.83 $\pm$ 0.36 & 4.45 & 99.8\% & 6.79 & 10.29 & $-$80.07 $\pm$ 7.34 \\
+\texttt{T2\_F402A} rep2 & 1.01 & 6.25 $\pm$ 1.39 & 9.45 & 9.5\% & 9.55 & 6.98 & $-$58.63 $\pm$ 7.69 \\
+\texttt{T2\_F402A} rep3 & 1.26 & 3.05 $\pm$ 0.60 & 5.13 & 97.1\% & 7.13 & 7.02 & $-$57.43 $\pm$ 7.56 \\
+\texttt{T2\_NFR\_AAA} rep1 & 1.22 & 6.40 $\pm$ 0.85 & 8.29 & 1.9\% & 7.96 & 8.44 & $-$66.37 $\pm$ 10.49 \\
+\texttt{T2\_NFR\_AAA} rep2 & 1.37 & 4.75 $\pm$ 0.86 & 8.25 & 18.8\% & 7.78 & 9.10 & $-$67.86 $\pm$ 10.03 \\
+\texttt{T2\_NFR\_AAA} rep3 & 1.40 & 5.17 $\pm$ 1.15 & 8.96 & 13.8\% & 8.36 & 6.27 & $-$52.28 $\pm$ 8.57 \\
+\texttt{T1\_WT} rep1 & 1.33 & 5.67 $\pm$ 0.63 & 7.59 & 0.8\% & 8.31 & 7.52 & $-$70.89 $\pm$ 8.95 \\
+\texttt{T1\_WT} rep2 & 1.33 & 5.73 $\pm$ 1.24 & 10.59 & 1.7\% & 8.25 & 5.99 & $-$43.62 $\pm$ 12.71 \\
+\texttt{T1\_WT} rep3 & 1.46 & 7.41 $\pm$ 1.65 & 15.37 & 0.0\% & 10.09 & 3.41 & $-$34.89 $\pm$ 7.76 \\
+\texttt{T1\_R384W} rep1 & 1.44 & 4.62 $\pm$ 0.72 & 7.53 & 15.4\% & 8.41 & 5.28 & $-$50.36 $\pm$ 9.72 \\
+\texttt{T1\_R384W} rep2 & 1.51 & 5.37 $\pm$ 1.19 & 10.35 & 10.8\% & 8.64 & 5.55 & $-$50.55 $\pm$ 9.98 \\
+\texttt{T1\_R384W} rep3 & 1.34 & 4.49 $\pm$ 0.78 & 8.22 & 25.8\% & 8.43 & 6.21 & $-$56.90 $\pm$ 9.96 \\
+\bottomrule
+\end{longtable}
+\noindent{\scriptsize Five pre-packaged AlphaFold 3 Server JSON jobs remain queued in \texttt{af3\_inputs/} (\texttt{TESK1+ATP+2Mg}, \texttt{TESK1 WT vs $\Delta$Plug + Cofilin-1}, \texttt{TESK1 pSer437 + 14-3-3$\beta$ dimer}, \texttt{TESK2 WT vs NFR$\rightarrow$AAA + Cofilin-1}, and \texttt{LIMK1 + Cofilin-1 + ATP}).\par}
+}
+
+\section*{Supplementary Note S1: Extended Technical Details Moved from Main Text}
+{\raggedright
+\textbf{Atomic Plug--Cleft Contacts ($\le 3.7$\,{\AA} Heavy-Atom Distance in AFDB):} In human \gene{TESK1} (\texttt{AF-Q15569}), conserved polar and hydrophobic interactions include \texttt{Asp396.OD1--Lys179.NZ} (2.61\,{\AA}), \texttt{Leu395.O--Ser220.OG} (2.67\,{\AA}), \texttt{Arg377.NH2--Asp270.OD2} (2.72\,{\AA}), \texttt{Arg384.NH1--Leu229.O} (2.73\,{\AA}), \texttt{Asn379.ND2--Asp259.OD1} (2.75\,{\AA}), \texttt{Arg377.NH2--Arg263.O} (2.76\,{\AA}), \texttt{Phe381.CE1--Pro221.O} (3.23\,{\AA}), and \texttt{Phe381.CD2--Pro258.CG} (3.30\,{\AA}). In human \gene{TESK2} (\texttt{AF-Q96S53}), orthologous interactions include \texttt{Lys414.NZ--Asp176.OD2} (2.60\,{\AA}), \texttt{Lys398.NZ--Pro257.O} (2.70\,{\AA}), \texttt{Arg405.NH1--Leu228.O} (2.71\,{\AA}), \texttt{Asn400.ND2--Asp258.OD1} (2.78\,{\AA}), \texttt{Phe415.N--Gly218.O} (2.85\,{\AA}), \texttt{Phe402.CE1--Pro220.O} (3.20\,{\AA}), and \texttt{Phe402.CD2--Pro257.CG} (3.26\,{\AA}).
+
+\textbf{Sterically Occluded \gene{Cofilin-1} Residues on \texttt{5HVK} Chain B ($< 2.5$\,{\AA}):} Ala2, Gly4, Val5, Leu40, Lys45, Ile47, Asp79, Cys80, Arg81, Tyr82, Phe101, Ile102, Phe103, Trp104, Ala109, Pro110, Leu111, Lys112, Ser113, Lys114, Met115, Ile116, Tyr117, Ala118, Ser119, Ser120, Lys121, Asp122, Ala123, and Ile124 (30 residues total; minimum heavy-atom overlap = 0.36\,{\AA}).
+
+\textbf{Per-Residue Alignment Across Core Plug (\gene{TESK1} 378--388 vs \gene{TESK2} 399--409):} C-lobe-superposed C$\alpha$--C$\alpha$ separations are 0.28, 0.20, 0.11, 0.33, 0.27, 0.67, 0.69, 0.77, 0.98, 1.10, and 1.77\,{\AA}.\par}
+
+\end{document}

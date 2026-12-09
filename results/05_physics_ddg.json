@@ -1,0 +1,100 @@
+{
+  "TESK2": {
+    "platform_used": "CPU",
+    "protocol": "single_traj_MMGBSA_ff14SB_GBn2",
+    "core_range_used": "165-285",
+    "n_shell_res": 60,
+    "wt_dE_bind": -60.92,
+    "mutants": [
+      {
+        "label": "N400A (cleft H-bond)",
+        "dE_bind": -58.61,
+        "ddG": 2.31
+      },
+      {
+        "label": "F402A (hydrophobic anchor)",
+        "dE_bind": -53.39,
+        "ddG": 7.53
+      },
+      {
+        "label": "R405A (cleft H-bond)",
+        "dE_bind": -58.59,
+        "ddG": 2.33
+      },
+      {
+        "label": "K414A (active-site D176 lock)",
+        "dE_bind": -61.69,
+        "ddG": -0.77
+      },
+      {
+        "label": "Triple_NFR_AAA",
+        "dE_bind": -44.54,
+        "ddG": 16.38
+      },
+      {
+        "label": "S403D (phosphomimetic switch)",
+        "dE_bind": -62.42,
+        "ddG": -1.5
+      },
+      {
+        "label": "A404V (gnomAD AC=10 control)",
+        "dE_bind": -63.44,
+        "ddG": -2.52
+      },
+      {
+        "label": "T397A (flank control)",
+        "dE_bind": -62.73,
+        "ddG": -1.81
+      }
+    ]
+  },
+  "TESK1": {
+    "platform_used": "CPU",
+    "protocol": "single_traj_MMGBSA_ff14SB_GBn2",
+    "core_range_used": "164-286",
+    "n_shell_res": 59,
+    "wt_dE_bind": -61.39,
+    "mutants": [
+      {
+        "label": "N379A (cleft H-bond)",
+        "dE_bind": -55.93,
+        "ddG": 5.45
+      },
+      {
+        "label": "F381A (hydrophobic anchor)",
+        "dE_bind": -50.75,
+        "ddG": 10.64
+      },
+      {
+        "label": "R384A (cleft H-bond)",
+        "dE_bind": -58.19,
+        "ddG": 3.2
+      },
+      {
+        "label": "D396A (K179 salt-bridge)",
+        "dE_bind": -58.39,
+        "ddG": 3.0
+      },
+      {
+        "label": "Triple_NFR_AAA",
+        "dE_bind": -42.83,
+        "ddG": 18.56
+      },
+      {
+        "label": "S382D (phosphomimetic switch)",
+        "dE_bind": -59.68,
+        "ddG": 1.71
+      },
+      {
+        "label": "V378I (gnomAD AC=1 control)",
+        "dE_bind": -62.05,
+        "ddG": -0.67
+      },
+      {
+        "label": "T376A (flank control)",
+        "dE_bind": -61.45,
+        "ddG": -0.06
+      }
+    ]
+  }
+}
