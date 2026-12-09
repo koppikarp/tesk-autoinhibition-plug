@@ -19,22 +19,22 @@ def draw(fig):
     ax.axhline(0.75, color=PAL["gray"], ls=":", lw=0.8, zorder=1)
 
     anchors = [
-        (179, r"K179 (2.61 $\mathrm{\AA}$)", (6.2, 0.72)),
-        (220, r"S220 (2.67 $\mathrm{\AA}$)", (6.4, 0.59)),
-        (270, r"D270 (2.72 $\mathrm{\AA}$)", (6.4, 0.46)),
-        (230, r"R230 (4.12 $\mathrm{\AA}$)", (8.5, 0.33)),
+        (179, r"K179 (2.61 $\mathrm{\AA}$)", (8.2, 0.72)),
+        (220, r"S220 (2.67 $\mathrm{\AA}$)", (8.2, 0.59)),
+        (270, r"D270 (2.72 $\mathrm{\AA}$)", (8.2, 0.46)),
+        (230, r"R230 (4.12 $\mathrm{\AA}$)", (8.2, 0.33)),
     ]
     for r1, txt, xypos in anchors:
         hits = [r for r in sdrs if r["r_tesk1"] == r1]
         if hits:
             h = hits[0]
             ax.annotate(txt, xy=(h["d_plug"], h["jsd"]), xytext=xypos,
-                        fontsize=6.5, fontweight="bold", color=PAL["ink"],
+                        ha="left", va="center", fontsize=6.4, fontweight="bold", color=PAL["ink"],
                         arrowprops=dict(arrowstyle="->", color=PAL["red"], lw=0.7))
 
     ax.text(0.97, 0.05,
             f"SDR $\\leq 5\\,\\mathrm{{\\AA}}$: {sf['near_sdr']}/{sf['near_tot']} vs {sf['far_sdr']}/{sf['far_tot']}\n"
-            f"OR = {sf['odds_ratio']:.2f}, Fisher $p = {sf['p_value']:.2f}$",
+            f"OR = {sf['odds_ratio']:.2f}, two-sided Fisher $p = {sf['p_value']:.2f}$",
             transform=ax.transAxes, ha="right", va="bottom", fontsize=6.5, color=PAL["ink"],
             bbox=dict(boxstyle="square,pad=0.35", fc=PAL["white"], ec=PAL["ink"], lw=0.6))
 

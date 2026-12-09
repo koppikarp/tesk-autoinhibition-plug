@@ -300,11 +300,12 @@ n_sdr_near = sum(1 for x in sdr_rows if x["is_sdr"] and x["near_plug_5A"])
 n_non_near = sum(1 for x in sdr_rows if not x["is_sdr"] and x["near_plug_5A"])
 n_sdr_far = sum(1 for x in sdr_rows if x["is_sdr"] and not x["near_plug_5A"])
 n_non_far = sum(1 for x in sdr_rows if not x["is_sdr"] and not x["near_plug_5A"])
-odds, p_fisher = fisher_exact([[n_sdr_near, n_non_near], [n_sdr_far, n_non_far]], alternative="greater")
+odds, p_fisher = fisher_exact([[n_sdr_near, n_non_near], [n_sdr_far, n_non_far]], alternative="two-sided")
+_, p_fisher_greater = fisher_exact([[n_sdr_near, n_non_near], [n_sdr_far, n_non_far]], alternative="greater")
 print(f"  Aligned kinase core residues: {len(sdr_rows)}")
 print(f"  Plug-contacting (<=5.0 A): {n_sdr_near}/{n_sdr_near+n_non_near} ({100*n_sdr_near/max(1,n_sdr_near+n_non_near):.1f}%) are TESK-vs-LIMK SDRs!")
 print(f"  Non-plug core (>5.0 A):     {n_sdr_far}/{n_sdr_far+n_non_far} ({100*n_sdr_far/max(1,n_sdr_far+n_non_far):.1f}%) are TESK-vs-LIMK SDRs!")
-print(f"  Fisher exact OR = {odds:.2f}, one-sided p = {p_fisher:.2e}")
+print(f"  Fisher exact OR = {odds:.2f}, two-sided p = {p_fisher:.3e} (one-sided greater p = {p_fisher_greater:.3e})")
 print("\n  TESK-specific SDRs at the plug interface (<=5.0 A):")
 for x in sorted([z for z in sdr_rows if z["is_sdr"] and z["near_plug_5A"]], key=lambda z: z["d_plug"]):
     print(f"    TESK1 {x['r_tesk1']:3d}{x['tesk_top']} / TESK2 {x['r_tesk2']:3d}{x['tesk_top']}  vs  LIMK1 {x['r_limk1']:3d}{x['limk_top']} / LIMK2 {x['r_limk2']:3d}{x['limk_top']} | d_plug={x['d_plug']:.2f} A | JSD={x['jsd']:.3f}")
@@ -332,7 +333,7 @@ u_stats = {k: check_ortholog_motifs(v, k) for k, v in orth_sets.items()}
 (RES / "02_evolution_and_sdrs.json").write_text(json.dumps({
     "per_res_cons": per_res_cons,
     "sdr_rows": sdr_rows,
-    "sdr_fisher": {"near_sdr": n_sdr_near, "near_tot": n_sdr_near+n_non_near, "far_sdr": n_sdr_far, "far_tot": n_sdr_far+n_non_far, "odds_ratio": round(float(odds),3), "p_value": float(p_fisher)},
+    "sdr_fisher": {"near_sdr": n_sdr_near, "near_tot": n_sdr_near+n_non_near, "far_sdr": n_sdr_far, "far_tot": n_sdr_far+n_non_far, "odds_ratio": round(float(odds),3), "p_value": float(p_fisher), "p_value_one_sided_greater": float(p_fisher_greater)},
     "uniprot_ortholog_stats": u_stats
 }, indent=2))
 print("\nSaved results/02_evolution_and_sdrs.json")

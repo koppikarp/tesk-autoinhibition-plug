@@ -50,19 +50,21 @@ def draw(fig):
             _box(ax, s, y - 0.14, w, 0.28, fc=col, ec=PAL["ink"], lw=0.65, r=0.04)
             if w >= 55 and nm:
                 txt_col = PAL["white"] if col in (PAL["blue"], PAL["purple"]) else PAL["ink"]
-                ax.text(s + w / 2, y, nm, ha="center", va="center", fontsize=6.6, fontweight="bold", color=txt_col, zorder=4)
+                fsize = 5.6 if len(nm) > 10 else 6.6
+                ax.text(s + w / 2, y, nm, ha="center", va="center", fontsize=fsize, fontweight="bold", color=txt_col, zorder=4)
 
     ax.annotate("Plug", xy=(387, -0.14), xytext=(387, -0.42),
-                ha="center", va="bottom", fontsize=6.4, color=PAL["red"], fontweight="bold",
-                arrowprops=dict(arrowstyle="->", color=PAL["red"], lw=0.7))
-    ax.annotate(r"$\Delta$C (~10$\times$)", xy=(340, 0.0), xytext=(515, -0.42),
                 ha="center", va="bottom", fontsize=6.4, color=PAL["red"], fontweight="bold",
                 arrowprops=dict(arrowstyle="->", color=PAL["red"], lw=0.7))
     ax.annotate("pSer437 (rat S439)", xy=(438, 0.14), xytext=(530, 0.42),
                 ha="center", fontsize=6.2, color=PAL["ink"],
                 arrowprops=dict(arrowstyle="->", color=PAL["green"], lw=0.7))
     ax.annotate("Plug", xy=(408, 0.86), xytext=(408, 0.56),
-                ha="center", va="bottom", fontsize=6.4, color=PAL["red"], fontweight="bold")
+                ha="center", va="bottom", fontsize=6.4, color=PAL["red"], fontweight="bold",
+                arrowprops=dict(arrowstyle="->", color=PAL["red"], lw=0.7))
+    ax.annotate(r"$\Delta$C (~10$\times$)", xy=(335, 1.02), xytext=(255, 1.50),
+                ha="center", va="center", fontsize=6.4, color=PAL["red"], fontweight="bold",
+                arrowprops=dict(arrowstyle="->", color=PAL["red"], lw=0.7))
     ax.annotate("pSer456", xy=(457, 1.14), xytext=(530, 1.40),
                 ha="center", fontsize=6.2, color=PAL["ink"],
                 arrowprops=dict(arrowstyle="->", color=PAL["green"], lw=0.7))

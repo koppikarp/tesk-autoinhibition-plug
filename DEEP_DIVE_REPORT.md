@@ -18,7 +18,7 @@ Here, multi-modal computational investigation establishes a concrete, falsifiabl
 - **Both `TESK1` (`378–396`) and `TESK2` (`399–417`) harbor a deeply conserved `>550-Myr` disordered linear motif (`VNPFS[L/A]R[E/Q]DL[R/M]GGKIK[L/F][L/F]D`) situated ~40 residues upstream of the `14-3-3β` phosphorylation site (`Ser437`/`Ser456`).**
 - Independently folded AlphaFold models of `TESK1` and `TESK2` superpose over their rigid C-lobes (`0.65 Å` Cα RMSD across `96` identical residues) and place the first 10 core residues of the plug (`VNPFSxR[E/Q]DL`) at **`0.11–1.10 Å` Cα equivalence** inside the Cofilin-binding substrate cleft, burying **`900.4 Å²`** (`TESK1`) and **`831.8 Å²`** (`TESK2`) of solvent-accessible surface area (`1,800.9 Å²` and `1,663.6 Å²` total buried surface).
 - Rigid superposition onto the experimental `LIMK1–Cofilin-1` co-crystal structure (**PDB `5HVK`**, kinase-dead `D460N`/`HRNL`; rigid C-lobe RMSD `1.82 Å` to `TESK1`) shows that the `TESK1` plug directly sterically occludes **`30` Cofilin-1 residues (`< 2.5 Å`, min `0.36 Å`)** while approaching the nucleotide/Mg pocket (`5HVK` `ANP+Mg` min `3.84 Å`) and forming direct salt-bridge/H-bond contacts with the catalytic loop (`TESK2 Lys414.NZ–Asp176.OD2 = 2.60 Å`, `TESK1 Asp396.OD1–Lys179.NZ = 2.61 Å`).
-- Five orthogonal lines of non-AlphaFold evidence—(i) basal cephalochordate emergence in lancelet (*Branchiostoma lanceolatum* `A0A8J9YXQ4`) **before** `14-3-3` acquisition (`0/1,664` `LIMK1`/`LIMK2` controls), (ii) 100-vertebrate constraint islands (`nm_AA = 0.789–0.834` vs linkers `0.387–0.618`), (iii) zero-MSA single-sequence `ESMFold` docking of natural-linker `Human TESK2 WT` (`7.09 Å`) and `Frog TESK2` (`6.41 Å`) disrupted by `N400A/F402A/R405A` (`12.51 Å`) or `LIMK1` core swap (`19.93 Å`), (iv) `gnomAD v4` missense depletion (`p = 7.50e-3` & `4.75e-3`), `Ensembl VEP REVEL`/`CADD` deleteriousness peaks (`p = 3.48e-8` to `1.32e-4`), and TCGA somatic plug missense/truncations, and (v) `OpenMM AMBER ff14SB + GBn2` single-trajectory MM-GBSA (`ΔΔG = +16.38 / +18.56 kcal/mol` for `Triple_NFR_AAA` vs `-2.52..-0.06 kcal/mol` for benign controls)—converge on this two-tier cis-autoinhibitory mechanism.
+- Five orthogonal lines of non-AlphaFold evidence—(i) basal cephalochordate emergence in lancelet (*Branchiostoma lanceolatum* `A0A8J9YXQ4`) **before** `14-3-3` acquisition (`0/1,664` `LIMK1`/`LIMK2` C-terminal controls), (ii) 100-vertebrate constraint islands (`nm_AA = 0.789–0.834` vs linkers `0.387–0.618`), (iii) zero-MSA single-sequence `ESMFold` docking of natural-linker `Human TESK2 WT` (`7.09 Å`) and `Frog TESK2` (`6.41 Å`) disrupted by `N400A/F402A/R405A` (`12.51 Å`) or `LIMK1` core swap (`19.93 Å`), (iv) `gnomAD v4` missense depletion (two-sided `p = 1.50e-2` & `9.50e-3`), `Ensembl VEP REVEL`/`CADD` deleteriousness peaks (two-sided `p = 6.97e-8` to `2.64e-4`), and TCGA somatic plug missense/truncations, and (v) `OpenMM AMBER ff14SB + GBn2` single-trajectory MM-GBSA (`ΔΔG = +16.38 / +18.56 kcal/mol` for `Triple_NFR_AAA` vs `-2.52..-0.06 kcal/mol` for benign controls)—converge on this two-tier cis-autoinhibitory mechanism.
 
 ---
 
@@ -28,7 +28,7 @@ Here, multi-modal computational investigation establishes a concrete, falsifiabl
 |---|---|---|---|
 | **Mechanistic Depth** | Atomic resolution of 25-yr biochemical mystery (`Toshima 2001` `~10×` `ΔC` activation & `14-3-3β` switch) | Domain-level `CBM9` homology + `PIKfyve–VAC14–FIG4` scaffolding prediction | Structural homology (`MUL1` IMS-like) for ARVC5 transmembrane/lumenal scaffold |
 | **Experimental Crystal Grounding** | Direct steric overlap (`30` Cofilin-1 residues, `0.36 Å`) onto `LIMK1–Cofilin` crystal (`5HVK`) | Bacterial `CBM9` (`4JPQ`/`1I8U`), lacks `C4orf33–VAC14` co-crystal anchor | `MUL1` IMS fold homology (`4.82e-5`), bulk `gnomAD mis_z = -0.29` |
-| **Genetic / Disease Signal** | `gnomAD v4` plug depletion (`p = 7.5e-3 / 4.8e-3`), VEP `REVEL`/`CADD` peak (`3.5e-8`), TCGA somatic hotspot (`R384W×2`, `R388S/G`, `R405H`, `N370Tfs*6×2`) | Pathway co-expression (`r = 0.49–0.61`) + `STRING exp = 0.79`, weaker genetic localization | ClinVar variants (`p.F161V`, `p.S279C`, `p.E300D`), unconstrained bulk |
+| **Genetic / Disease Signal** | `gnomAD v4` plug depletion (two-sided `p = 1.5e-2 / 9.5e-3`), VEP `REVEL`/`CADD` peak (`7.0e-8`), TCGA somatic hotspot (`R384W×2`, `R388S/G`, `R405H`, `N370Tfs*6×2`) | Pathway co-expression (`r = 0.49–0.61`) + `STRING exp = 0.79`, weaker genetic localization | ClinVar variants (`p.F161V`, `p.S279C`, `p.E300D`), unconstrained bulk |
 | **Computable Perturbations** | Yes — clean point mutations (`NFR->AAA`, `F->A`, `S->D`) + benign `gnomAD`/`flank` controls across ESMFold + OpenMM | Harder to score specific interface residue `ΔΔG` without experimental complex | Harder to test loss-of-function biochemistry *in silico* |
 
 ---
@@ -54,7 +54,7 @@ Ensembl naturally encodes truncated isoforms that omit the autoinhibitory plug (
 
 ### 3.2 Deep Chordate Evolution, 100-Vertebrate Constraint & SDR Audit ([`02_evolution_and_sdrs.json`](file:///Users/pratik/Development/Sequencing/human_mechanism_hunt/tesk_autoinhibition_deepdive/results/02_evolution_and_sdrs.json), [Figure 1](file:///Users/pratik/Development/Sequencing/human_mechanism_hunt/tesk_autoinhibition_deepdive/figures/fig1_architecture_evolution.png))
 
-Across **2,924** UniProt metazoan orthologs, the `V[NS]P[FY]` plug + `14-3-3` two-tier module is an exclusive synapomorphy of the `TESK` lineage (`0/1,664` in sister Cofilin kinases `LIMK1`/`LIMK2`):
+Across **2,924** UniProt metazoan orthologs, the `V[NS]P[FY]` plug + `14-3-3` two-tier module is an exclusive synapomorphy of the `TESK` lineage (`0/1,664` C-terminal plug/dual motifs in sister Cofilin kinases `LIMK1`/`LIMK2`):
 
 | Family | Sequences (`n`) | Has `V[NS]P[FY]` Plug | Has `14-3-3` `RxxSxP` | Has Both Motifs |
 |---|---|---|---|---|
@@ -66,7 +66,7 @@ Across **2,924** UniProt metazoan orthologs, the `V[NS]P[FY]` plug + `14-3-3` tw
 
 - **>550-Myr Ancestral Origin Before `14-3-3` Capture:** Lancelet (*Branchiostoma lanceolatum*, `A0A8J9YXQ4`, `664 aa`) preserves both the TESK-diagnostic catalytic motif (`HRDLTSK`) and an intact plug (`348–371`: `TAVNPFSTIEHLKGGRTKLLDNPS`), while **lacking the `14-3-3` binding motif**. Thus, cis-autoinhibition preceded `14-3-3`-mediated regulatory switching.
 - **100-Vertebrate Neutral-Rate Control:** In `TESK1`, the 19-aa plug (`378–396`) matches the folded kinase core (`nm_AA = 0.789, fish_AA = 0.796`, low neutral synonymous conservation `4D_nm = 0.353`) while standing sharply above flanking disordered `Linker` (`320–375`: `nm_AA = 0.387, fish_AA = 0.258`), `Spacer` (`397–432`: `nm_AA = 0.394`), and `ProTail` (`446–626`: `nm_AA = 0.413, fish_AA = 0.299`). In `TESK2`, the plug (`399–417`) likewise shows **`nm_AA = 0.834, fish_AA = 0.769`** vs `Linker` (`0.618`/`0.565`), `Spacer` (`0.540`/`0.450`), and `ProTail` (`0.445`/`0.423`).
-- **SDR Co-Evolution Audit (Honest Dual Result):** Across `247` aligned `TESK`-vs-`LIMK` kinase-core positions, Specificity-Determining Residues (`JSD > 0.75`, `freq >= 0.80`) are **not globally enriched** within `5.0 Å` of the plug (`4/39 = 10.3%` near plug vs `41/208 = 19.7%` elsewhere; `OR = 0.466`, two-sided Fisher `p = 0.956`). This occurs because the primary hydrophobic/acidic Cofilin docking pocket (`Asp259/258`, `Pro221/220`, `Leu229/228`, `Asp176`) is shared with `LIMK1/2`. Nevertheless, **four 100%-switched SDR anchors (`JSD = 0.953–1.000`) make direct `2.61–4.12 Å` contacts with the plug**:
+- **SDR Co-Evolution Audit (Honest Dual Result):** Across `247` aligned `TESK`-vs-`LIMK` kinase-core positions, Specificity-Determining Residues (`f_t >= 0.85`, `f_l >= 0.80`, cross-family `<= 0.10`, `JSD >= 0.732`) are **not globally enriched** within `5.0 Å` of the plug (`4/39 = 10.3%` near plug vs `41/208 = 19.7%` elsewhere; `OR = 0.466`, two-sided Fisher `p = 0.183`). This occurs because the primary hydrophobic/acidic Cofilin docking pocket (`Asp259/258`, `Pro221/220`, `Leu229/228`, `Asp176`) is shared with `LIMK1/2`. Nevertheless, **four 100%-switched SDR anchors (`JSD = 0.953–1.000`) make direct `2.61–4.12 Å` contacts with the plug**:
   1. `TESK1 Lys179` / `TESK2 Lys180` (`K=100%` vs `LIMK His=97.9%`, `JSD = 1.000`, `2.61 Å` salt bridge to `TESK1 Asp396.OD1`).
   2. `TESK1 Ser220` / `TESK2 Ser219` (`S=99.5%` vs `LIMK Asn=100%`, `JSD = 1.000`, `2.67 Å` H-bond `Ser220.OG–Leu395.O`).
   3. `TESK1 Asp270` / `TESK2 Asp269` (`D=98.4%` vs `LIMK Asn=99.5%`, `JSD = 0.953`, `2.72 Å` salt bridge `Asp270.OD2–Arg377.NH2`).
@@ -108,20 +108,20 @@ Replacing the natural 83-aa linker with an 8-aa `GGSGGSGG` tether physically pre
 |---|---|---|---|---|---|
 | **`TESK1 Core`** | 55–315 | 265 / 148 | 0.322 (84/261) | 5.62 | — |
 | **`TESK1 Linker`** | 320–375 | 91 / 26 | 0.125 (7/56) | 28.07 | — |
-| **`TESK1 Plug`** | **378–396** | 19 / 7 | **0.421 (8/19)** | **3.79** *(med 1.0)* | **`p = 7.50e-3`** *(vs ProTail `2.46e-2`)*; Fisher 0-mis **`p = 9.17e-3`** |
+| **`TESK1 Plug`** | **378–396** | 19 / 7 | **0.421 (8/19)** | **3.79** *(med 1.0)* | **`p = 1.50e-2`** *(vs ProTail `4.92e-2`)*; Fisher 0-mis **`p = 1.63e-2`** |
 | **`TESK1 ProTail`** | 446–626 | 276 / 109 | 0.171 (31/181) | 165.28 | — |
-| **`TESK2 Core`** | 49–309 | 285 / 121 | 0.318 (83/261) | 18.2 | — |
-| **`TESK2 Linker`** | 315–396 | 112 / 41 | 0.232 (19/82) | 42.4 | — |
-| **`TESK2 Plug`** | **399–417** | 14 / 4 | **0.526 (10/19)** | **3.0** *(med 0.0)* | **`p = 4.75e-3`** *(vs ProTail `1.27e-2`)*; Fisher 0-mis **`p = 1.35e-2`** |
-| **`TESK2 ProTail`** | 465–571 | 134 / 58 | 0.262 (28/107) | 33.2 | — |
+| **`TESK2 Core`** | 49–309 | 285 / 121 | 0.318 (83/261) | 18.24 | — |
+| **`TESK2 Linker`** | 315–396 | 112 / 41 | 0.232 (19/82) | 42.43 | — |
+| **`TESK2 Plug`** | **399–417** | 14 / 4 | **0.526 (10/19)** | **2.95** *(med 0.0)* | **`p = 9.50e-3`** *(vs ProTail `2.53e-2`)*; Fisher 0-mis **`p = 2.16e-2`** |
+| **`TESK2 ProTail`** | 465–571 | 134 / 58 | 0.262 (28/107) | 33.24 | — |
 
-In contrast, `LIMK1` (`Tail` `mean AC = 46.0`) and `LIMK2` (`Tail` `mean AC = 39.0`, `0-mis = 0.033`) exhibit unconstrained C-termini.
+In contrast, `LIMK1` (`Tail` `mean AC = 46.0`) and `LIMK2` (`Tail` `mean AC = 39.03`, `0-mis = 0.033`) exhibit unconstrained C-termini.
 
-- **Non-AlphaFold Pathogenicity Peak (`Ensembl VEP`):** Across missense variants flanking the plug (`~125 aa` window), the plug exhibits a highly significant spike in both `REVEL` and `CADD Phred`:
-  - `TESK1`: Plug `REVEL mean = 0.290` vs flank `0.114` (**`p = 3.48e-8`**); Plug `CADD mean = 25.59` vs flank `17.70` (**`p = 1.05e-6`**).
-  - `TESK2`: Plug `REVEL mean = 0.440` vs flank `0.218` (**`p = 1.32e-4`**); Plug `CADD mean = 24.2` vs flank `17.7` (**`p = 4.18e-5`**).
+- **Non-AlphaFold Pathogenicity Peak (`Ensembl VEP`):** Across missense variants flanking the plug (`< 433` / `< 452` control bounds), the plug exhibits a highly significant two-sided spike in both `REVEL` and `CADD Phred`:
+  - `TESK1`: Plug `REVEL mean = 0.290` vs flank `0.114` (**`p = 6.97e-8`**); Plug `CADD mean = 25.59` vs flank `17.70` (**`p = 2.10e-6`**).
+  - `TESK2`: Plug `REVEL mean = 0.440` vs flank `0.218` (**`p = 2.64e-4`**); Plug `CADD mean = 24.19` vs flank `17.72` (**`p = 8.35e-5`**).
 
-- **TCGA PanCan Atlas 2018 Somatic Mutations (cBioPortal):** Across 32 TCGA studies (`TESK1 n = 86`, `TESK2 n = 111`), multiple somatic missense mutations directly target anchor residues inside the plug (`TESK1` `R384W` recurrent in `STAD` & `UCEC`, `L387I` in `UCEC`, `R388S` in `SKCM`, `R388G` in `UCEC`; `TESK2` `R405H` in `LUSC`, `G411S` in `COADREAD`, `K412Qfs*6` in `BRCA`), alongside **C-terminal truncations that cleanly amputate the plug while preserving the intact kinase domain** (`TESK1` `N370Tfs*6` recurrent in `COADREAD` & `STAD`, `R377*` in `UCEC`; `TESK2` `H353Tfs*28` in `BRCA`, `K412Qfs*6` in `BRCA`, `G436*` in `SKCM`).
+- **TCGA PanCan Atlas 2018 Somatic Mutations (cBioPortal):** Across 32 TCGA studies (`TESK1 n = 86`, `TESK2 n = 111`), multiple somatic missense mutations directly target anchor residues inside the plug (`TESK1` `R384W` recurrent in `STAD` & `UCEC`, `L387I` in `UCEC`, `R388S` in `SKCM`, `R388G` in `UCEC`; `TESK2` `R405H` in `LUSC`, `G411S` in `COADREAD`, `K412Qfs*6` in `BRCA`), alongside **C-terminal truncations that excise the plug (`TESK1` `N370Tfs*6` in `COADREAD` & `STAD`, `R377*` in `UCEC`; `TESK2` `H353Tfs*28` in `BRCA`) or truncate before the 14-3-3β switch (`TESK2 G436*` in `SKCM`)**.
 
 - **GTEx v2 (54-Tissue `log2(1+TPM)`) & HPA:** `TESK1` co-expresses most strongly with `PARVA` (`r = 0.599`), `SPRED1` (`0.531`), `CFL2` (`0.468`), `TESK2` (`0.467`), `YWHAB` (`0.461`), and `CFL1` (`0.361`), whereas `TESK2` correlates with `LIMK2` (`0.743`), `TESK1` (`0.467`), `CFL1` (`0.376`), and `YWHAB` (`0.303`). HPA assigns `TESK2` to `Nucleoplasm` (concordant with `PMID:11418599`).
 

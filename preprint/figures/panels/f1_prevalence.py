@@ -22,14 +22,16 @@ def draw(fig):
     ax.bar(x + w, both, w, color=PAL["blue"], edgecolor=PAL["ink"], lw=0.45, label="Both motifs")
 
     for i, val in enumerate(vnp):
-        ax.text(x[i] - w, val + 1.8, f"{val:.0f}%", ha="center", va="bottom", fontsize=6.5, color=PAL["ink"])
+        dx = -0.05 if i == 1 else 0.0
+        ax.text(x[i] - w + dx, val + 1.8, f"{val:.0f}%", ha="center", va="bottom", fontsize=5.8, color=PAL["ink"])
     for i, val in enumerate(both):
         if val > 0:
-            ax.text(x[i] + w, val + 1.8, f"{val:.0f}%", ha="center", va="bottom", fontsize=6.5, color=PAL["ink"])
+            dx = 0.06 if i in (0, 1) else 0.0
+            ax.text(x[i] + w + dx, val + 1.8, f"{val:.0f}%", ha="center", va="bottom", fontsize=5.8, color=PAL["ink"])
 
     ax.set_xticks(x)
     ax.set_xticklabels(labels, fontsize=6.8)
-    ax.set_ylim(0, 108)
+    ax.set_ylim(0, 114)
     ax.set_ylabel("UniProt orthologs (%)", fontsize=7.5)
     ax.set_title("Lineage co-retention vs LIMK1/2", fontsize=8.0, fontweight="bold", pad=5)
     ax.legend(loc="upper right", frameon=False, fontsize=6.8)

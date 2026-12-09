@@ -16638,7 +16638,8 @@
     "far_sdr": 41,
     "far_tot": 208,
     "odds_ratio": 0.466,
-    "p_value": 0.9560128922096022
+    "p_value": 0.18280937159773913,
+    "p_value_one_sided_greater": 0.9560128922096022
   },
   "uniprot_ortholog_stats": {
     "TESK1": {

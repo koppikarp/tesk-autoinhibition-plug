@@ -81,10 +81,10 @@ for gene, acc, regions in [
         p_acs = reg_res["Plug"]["acs_per_res"]
         l_acs = reg_res["Linker"]["acs_per_res"]
         t_acs = reg_res["ProTail"]["acs_per_res"]
-        _, p_mw_link = mannwhitneyu(p_acs, l_acs, alternative="less")
-        _, p_mw_tail = mannwhitneyu(p_acs, t_acs, alternative="less")
+        _, p_mw_link = mannwhitneyu(p_acs, l_acs, alternative="two-sided")
+        _, p_mw_tail = mannwhitneyu(p_acs, t_acs, alternative="two-sided")
         _, p_zm_link = fisher_exact([[reg_res["Plug"]["zero_mis_cnt"], reg_res["Plug"]["L"]-reg_res["Plug"]["zero_mis_cnt"]],
-                                     [reg_res["Linker"]["zero_mis_cnt"], reg_res["Linker"]["L"]-reg_res["Linker"]["zero_mis_cnt"]]], alternative="greater")
+                                     [reg_res["Linker"]["zero_mis_cnt"], reg_res["Linker"]["L"]-reg_res["Linker"]["zero_mis_cnt"]]], alternative="two-sided")
         reg_res["stats_vs_controls"] = {"mw_plug_vs_linker_p": float(p_mw_link), "mw_plug_vs_protail_p": float(p_mw_tail), "fisher_0mis_vs_linker_p": float(p_zm_link)}
         print(f"  -> Plug vs Linker: MW-U AC p={p_mw_link:.2e}, 0-mis Fisher p={p_zm_link:.2e} | Plug vs ProTail MW-U p={p_mw_tail:.2e}")
     gn_out[gene] = {"constraint": gd.get("gnomad_constraint"), "regions": reg_res}
@@ -132,8 +132,8 @@ for gene, lo, hi, p_lo, p_hi in [("TESK1", 320, 450, 378, 396), ("TESK2", 320, 4
     flank_rev = [x["revel"] for x in pts if not (p_lo <= x["pos"] <= p_hi) and x["pos"] < (433 if gene=="TESK1" else 452) and x["revel"] is not None]
     plug_cadd = [x["cadd"] for x in pts if p_lo <= x["pos"] <= p_hi and x["cadd"] is not None]
     flank_cadd = [x["cadd"] for x in pts if not (p_lo <= x["pos"] <= p_hi) and x["pos"] < (433 if gene=="TESK1" else 452) and x["cadd"] is not None]
-    _, p_rev = mannwhitneyu(plug_rev, flank_rev, alternative="greater") if plug_rev and flank_rev else (0, 1.0)
-    _, p_cadd = mannwhitneyu(plug_cadd, flank_cadd, alternative="greater") if plug_cadd and flank_cadd else (0, 1.0)
+    _, p_rev = mannwhitneyu(plug_rev, flank_rev, alternative="two-sided") if plug_rev and flank_rev else (0, 1.0)
+    _, p_cadd = mannwhitneyu(plug_cadd, flank_cadd, alternative="two-sided") if plug_cadd and flank_cadd else (0, 1.0)
     print(f"  {gene}: plug REVEL mean={np.mean(plug_rev):.3f} vs flank {np.mean(flank_rev):.3f} (p={p_rev:.2e}) | plug CADD mean={np.mean(plug_cadd):.1f} vs flank {np.mean(flank_cadd):.1f} (p={p_cadd:.2e})")
     vep_summary[gene] = {"points": pts, "plug_revel_mean": round(float(np.mean(plug_rev)),3), "flank_revel_mean": round(float(np.mean(flank_rev)),3), "p_revel": float(p_rev), "plug_cadd_mean": round(float(np.mean(plug_cadd)),2), "flank_cadd_mean": round(float(np.mean(flank_cadd)),2), "p_cadd": float(p_cadd)}
 

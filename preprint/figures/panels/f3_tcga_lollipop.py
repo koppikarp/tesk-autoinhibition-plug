@@ -9,23 +9,23 @@ def draw(fig):
     c2 = json.loads((DATA_DIR / "cbio_TESK2.json").read_text())
     ax = fig.add_subplot(111)
     ax.set_xlim(1, 645)
-    ax.set_ylim(-0.25, 2.58)
+    ax.set_ylim(-0.42, 2.68)
     ax.spines["left"].set_visible(False)
     ax.set_yticks([])
 
-    t1_off = {(368, True): (155, 2.15), (369, True): (155, 2.15), (370, True): (155, 2.15),
-              (377, True): (280, 2.38), (384, False): (415, 2.38), (387, False): (480, 2.10), (388, False): (520, 1.82)}
-    t2_off = {(353, True): (165, 0.94), (405, False): (345, 1.08), (411, False): (455, 1.12),
-              (411, True): (518, 0.84), (412, True): (518, 0.84), (436, True): (545, 0.56)}
+    t1_off = {(368, True): (155, 2.22), (369, True): (155, 2.22), (370, True): (155, 2.22),
+              (377, True): (280, 2.45), (384, False): (415, 2.45), (387, False): (480, 2.18), (388, False): (520, 1.90)}
+    t2_off = {(353, True): (165, 0.98), (405, False): (345, 1.12), (411, False): (455, 1.16),
+              (411, True): (518, 0.88), (412, True): (518, 0.88), (436, True): (545, 0.60)}
 
     for yb, title, raw, prng, krng, s14, L, offs in [
-        (1.36, f"TESK1 (TCGA n={len(c1)})", c1, (378, 396), (53, 316), 437, 626, t1_off),
-        (0.14, f"TESK2 (TCGA n={len(c2)})", c2, (399, 417), (49, 313), 456, 571, t2_off),
+        (1.48, f"TESK1 (TCGA n={len(c1)})", c1, (378, 396), (53, 316), 437, 626, t1_off),
+        (0.18, f"TESK2 (TCGA n={len(c2)})", c2, (399, 417), (49, 313), 456, 571, t2_off),
     ]:
         ax.add_patch(Rectangle((krng[0], yb - 0.055), krng[1] - krng[0], 0.11, fc=PAL["blue_lt"], ec=PAL["ink"], lw=0.45, zorder=2))
         ax.add_patch(Rectangle((prng[0], yb - 0.065), prng[1] - prng[0], 0.13, fc=PAL["red"], ec=PAL["ink"], lw=0.5, zorder=3))
         ax.plot([1, L], [yb, yb], color=PAL["ink"], lw=1.0, zorder=1)
-        ax.text(4, yb + 0.12, title, fontsize=7.0, fontweight="bold", color=PAL["ink"])
+        ax.text(4, yb - 0.13, title, va="top", ha="left", fontsize=7.0, fontweight="bold", color=PAL["ink"])
 
         counts = {}
         for m in raw:

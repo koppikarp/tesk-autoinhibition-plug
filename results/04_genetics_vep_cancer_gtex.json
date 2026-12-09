@@ -684,9 +684,9 @@
           ]
         },
         "stats_vs_controls": {
-          "mw_plug_vs_linker_p": 0.007500641122391985,
-          "mw_plug_vs_protail_p": 0.02459749749905401,
-          "fisher_0mis_vs_linker_p": 0.009171096677815927
+          "mw_plug_vs_linker_p": 0.01500128224478397,
+          "mw_plug_vs_protail_p": 0.04919499499810802,
+          "fisher_0mis_vs_linker_p": 0.01629967521307385
         }
       }
     },
@@ -1324,9 +1324,9 @@
           ]
         },
         "stats_vs_controls": {
-          "mw_plug_vs_linker_p": 0.00475141818659685,
-          "mw_plug_vs_protail_p": 0.012673578764968177,
-          "fisher_0mis_vs_linker_p": 0.013540171955401525
+          "mw_plug_vs_linker_p": 0.0095028363731937,
+          "mw_plug_vs_protail_p": 0.025347157529936354,
+          "fisher_0mis_vs_linker_p": 0.021633642660917076
         }
       }
     },
@@ -4329,10 +4329,10 @@
       ],
       "plug_revel_mean": 0.29,
       "flank_revel_mean": 0.114,
-      "p_revel": 3.483309435083012e-08,
+      "p_revel": 6.966618870166025e-08,
       "plug_cadd_mean": 25.59,
       "flank_cadd_mean": 17.7,
-      "p_cadd": 1.0505147713541202e-06
+      "p_cadd": 2.1010295427082403e-06
     },
     "TESK2": {
       "points": [
@@ -6121,10 +6121,10 @@
       ],
       "plug_revel_mean": 0.44,
       "flank_revel_mean": 0.218,
-      "p_revel": 0.00013193358215038965,
+      "p_revel": 0.0002638671643007793,
       "plug_cadd_mean": 24.19,
       "flank_cadd_mean": 17.72,
-      "p_cadd": 4.176093554525866e-05
+      "p_cadd": 8.352187109051732e-05
     }
   },
   "cbio": {
