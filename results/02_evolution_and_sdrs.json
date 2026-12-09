@@ -16644,25 +16644,28 @@
   "uniprot_ortholog_stats": {
     "TESK1": {
       "total": 496,
-      "has_vnpf": 445,
+      "has_vnpf": 452,
+      "has_vnpf_4mer": 445,
       "has_1433": 263,
-      "has_both": 247,
-      "has_both_downstream": 228,
+      "has_both": 236,
+      "has_both_downstream": 214,
       "has_1433_rslp": 160,
-      "has_both_rslp": 150
+      "has_both_rslp": 157
     },
     "TESK2": {
       "total": 697,
-      "has_vnpf": 464,
+      "has_vnpf": 657,
+      "has_vnpf_4mer": 464,
       "has_1433": 561,
-      "has_both": 418,
-      "has_both_downstream": 417,
+      "has_both": 548,
+      "has_both_downstream": 548,
       "has_1433_rslp": 598,
-      "has_both_rslp": 440
+      "has_both_rslp": 593
     },
     "LIMK1": {
       "total": 625,
-      "has_vnpf": 1,
+      "has_vnpf": 0,
+      "has_vnpf_4mer": 1,
       "has_1433": 48,
       "has_both": 0,
       "has_both_downstream": 0,
@@ -16672,6 +16675,7 @@
     "LIMK2": {
       "total": 1039,
       "has_vnpf": 0,
+      "has_vnpf_4mer": 0,
       "has_1433": 31,
       "has_both": 0,
       "has_both_downstream": 0,
@@ -16680,9 +16684,10 @@
     },
     "INV_TESK": {
       "total": 67,
-      "has_vnpf": 8,
+      "has_vnpf": 0,
+      "has_vnpf_4mer": 8,
       "has_1433": 21,
-      "has_both": 4,
+      "has_both": 0,
       "has_both_downstream": 0,
       "has_1433_rslp": 1,
       "has_both_rslp": 0

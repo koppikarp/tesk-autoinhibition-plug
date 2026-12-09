@@ -124,7 +124,7 @@ vnp_pct = [100*d2["uniprot_ortholog_stats"][k]["has_vnpf"]/d2["uniprot_ortholog_
 s14_pct = [100*d2["uniprot_ortholog_stats"][k]["has_1433"]/d2["uniprot_ortholog_stats"][k]["total"] for k in keys]
 both_pct = [100*d2["uniprot_ortholog_stats"][k]["has_both"]/d2["uniprot_ortholog_stats"][k]["total"] for k in keys]
 xp = np.arange(len(fams)); w = 0.25
-axC.bar(xp - w, vnp_pct, w, color=C_ORANGE, label="Has V[NS]P[FY] Plug")
+axC.bar(xp - w, vnp_pct, w, color=C_ORANGE, label="Has Bipartite Plug")
 axC.bar(xp, s14_pct, w, color=C_TEAL, label="Has 14-3-3 RxxSxP")
 axC.bar(xp + w, both_pct, w, color=C_BLUE, label="Has Both Motifs")
 for i, v in enumerate(vnp_pct):

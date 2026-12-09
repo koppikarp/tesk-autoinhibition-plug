@@ -315,6 +315,7 @@ def check_ortholog_motifs(rows, name):
     stats = {
         "total": len(rows),
         "has_vnpf": 0,
+        "has_vnpf_4mer": 0,
         "has_1433": 0,
         "has_both": 0,
         "has_both_downstream": 0,
@@ -322,14 +323,17 @@ def check_ortholog_motifs(rows, name):
         "has_both_rslp": 0,
     }
     examples = []
+    plug_pat = r"[VIL][NS]P[FY][STN].{3,8}G.{0,1}[KR][IVLT][KR]"
     for r in rows:
         seq = r["seq"]
-        mv = re.search(r"V[NS]P[FY]", seq)
+        mv = re.search(plug_pat, seq)
         hv = mv is not None
+        hv4 = re.search(r"V[NS]P[FY]", seq) is not None
         h14 = re.search(r"R..S.P", seq) is not None
         h14_down = hv and re.search(r"R..S.P", seq[mv.end():]) is not None
         h14_rslp = re.search(r"R.{1,3}RSLP", seq) is not None
         if hv: stats["has_vnpf"] += 1
+        if hv4: stats["has_vnpf_4mer"] += 1
         if h14: stats["has_1433"] += 1
         if hv and h14: stats["has_both"] += 1
         if h14_down: stats["has_both_downstream"] += 1

@@ -10,6 +10,9 @@ def draw(fig):
     ax.axvspan(-9.5, 9.5, color=PAL["red_lt"], zorder=0)
     ax.axvline(-9.5, color=PAL["red"], lw=0.5, ls=":", zorder=1)
     ax.axvline(9.5, color=PAL["red"], lw=0.5, ls=":", zorder=1)
+    ax.axvspan(44, 58, color=PAL["green_lt"], zorder=0)
+    ax.axvline(44, color=PAL["green"], lw=0.6, ls="--", zorder=1)
+    ax.text(51, 0.89, "14-3-3\n(excl.)", ha="center", va="top", fontsize=5.8, color=PAL["ink"], zorder=3)
 
     for gene, prng, col in [("TESK1", (378, 396), PAL["blue"]), ("TESK2", (399, 417), PAL["orange"])]:
         ctr = 0.5 * (prng[0] + prng[1])

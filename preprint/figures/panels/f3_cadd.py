@@ -8,6 +8,9 @@ def draw(fig):
     ax = fig.add_subplot(111)
 
     ax.axvspan(-9.5, 9.5, color=PAL["red_lt"], zorder=0)
+    ax.axvspan(44, 58, color=PAL["green_lt"], zorder=0)
+    ax.axvline(44, color=PAL["green"], lw=0.6, ls="--", zorder=1)
+    ax.text(51, 39.0, "14-3-3\n(excl.)", ha="center", va="top", fontsize=5.8, color=PAL["ink"], zorder=3)
     ax.axhline(20, color=PAL["gray"], ls="--", lw=0.8, zorder=1)
 
     for gene, prng, col in [("TESK1", (378, 396), PAL["blue"]), ("TESK2", (399, 417), PAL["orange"])]:

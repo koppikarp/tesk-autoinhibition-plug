@@ -94,16 +94,16 @@ Rat \gene{TESK2} & \texttt{Q924U5} & 570\,aa & \texttt{399-VNPFSARQDLKGGKVKFFD-4
 \toprule
 \multicolumn{5}{@{}l}{\textbf{S2a. UniProt Metazoan Homolog Motif Census ($n = 2,924$ total sequences)}} \\
 \midrule
-Lineage Cohort & Total ($n$) & Has \texttt{V[NS]P[FY]} Plug & Has 14-3-3 \texttt{RxxSxP} & Has Both Motifs \\
+Lineage Cohort & Total ($n$) & Has Bipartite Plug* & Has 14-3-3 \texttt{RxxSxP} & Has Both Motifs \\
 \midrule
-\gene{TESK1} & 496 & 445 (89.7\%) & 263 (53.0\%)* & 247 (49.8\%) \\
-\gene{TESK2} & 697 & 464 (66.6\%) & 561 (80.5\%) & 418 (60.0\%) \\
-\gene{LIMK1} & 625 & 1 (0.2\%) & 48 (7.7\%) & 0 (0.0\%) \\
+\gene{TESK1} & 496 & 452 (91.1\%) & 263 (53.0\%) & 236 (47.6\%) \\
+\gene{TESK2} & 697 & 657 (94.3\%) & 561 (80.5\%) & 548 (78.6\%) \\
+\gene{LIMK1} & 625 & 0 (0.0\%) & 48 (7.7\%) & 0 (0.0\%) \\
 \gene{LIMK2} & 1,039 & 0 (0.0\%) & 31 (3.0\%) & 0 (0.0\%) \\
-Invertebrate TESK (\texttt{INV\_TESK}) & 67 & 8 (11.9\%) & 21 (31.3\%) & 4 (6.0\%)* \\
+Non-chordate Inv.\ TESK (\texttt{INV\_TESK}) & 67 & 0 (0.0\%) & 21 (31.3\%) & 0 (0.0\%) \\
 \bottomrule
 \end{longtable}
-\noindent{\scriptsize\raggedright *Canonical Mode-1 14-3-3 motif regex \texttt{R..S.P} (\texttt{RxxSxP}); requiring the motif strictly downstream of \texttt{V[NS]P[FY]} yields 228/496 (46.0\%) dual-motif hits in \gene{TESK1}, 417/697 (59.8\%) in \gene{TESK2}, and 0/67 (0.0\%) in \texttt{INV\_TESK} (all 4 full-length \texttt{INV\_TESK} dual hits are N-terminal \spname{Trichinella} motifs at residues 78--120 upstream of the plug at 589--638). Under a stricter TESK-specific \texttt{R.\{1,3\}RSLP} sensitivity filter, 14-3-3 prevalence is 160/496 (32.3\%) in \gene{TESK1}, 598/697 (85.8\%) in \gene{TESK2}, 1/625 (0.2\%) in \gene{LIMK1} (N-terminal LIM1 \texttt{37-RGRSLP} in \texttt{A0A8C7J9J3}), 0/1,039 (0.0\%) in \gene{LIMK2}, and 1/67 (1.5\%) in \texttt{INV\_TESK}. Lancelet \spname{Branchiostoma lanceolatum} (\texttt{A0A8J9YXQ4}, 664\,aa) preserves \texttt{HRDLTSK} and the 19-residue core plug \texttt{428-VNPFSTIEHLKGGRTKLLD-446} (extended \texttt{426-SRVNPFSTIEHLKGGRTKLLDNPS-449}) with zero canonical \texttt{RxxSxP} matches across its sequence. The lone 1/625 \gene{LIMK1} \texttt{V[NS]P[FY]} hit (\texttt{A0ACF8G8G6}, \spname{Arapaima gigas}) maps to an N-terminal PDZ residue (\texttt{185-VSPY}); 0/1,664 \gene{LIMK1}/\gene{LIMK2} homologs carry a C-terminal plug or dual motif.\par}
+\noindent{\scriptsize\raggedright *Bipartite plug regex \texttt{[VIL][NS]P[FY][STN].\{3,8\}G.\{0,1\}[KR][IVLT][KR]} captures both the N-terminal cleft anchor and C-terminal catalytic-loop anchor (including vertebrate \texttt{INPFS}/\texttt{LNPFS} variants, \spname{X. tropicalis} \texttt{G-RIK}, and lancelet \spname{Branchiostoma lanceolatum} \texttt{A0A8J9YXQ4} \texttt{428-VNPFSTIEHLKGGRTKLLD-446}, which lacks canonical \texttt{RxxSxP} across all 664\,aa); 0/1,664 \gene{LIMK1}/\gene{LIMK2} and 0/67 non-chordate invertebrate \gene{TESK} sequences match this bipartite plug (whereas an unanchored 4-mer \texttt{V[NS]P[FY]} search yields incidental matches in 1/625 \gene{LIMK1} PDZ domains and 8/67 protostome \texttt{INV\_TESK} sequences lacking the downstream \texttt{GGKIK} element). Canonical Mode-1 14-3-3 regex \texttt{R..S.P} (\texttt{RxxSxP}) yields 214/496 (43.1\%) \gene{TESK1} and 548/697 (78.6\%) \gene{TESK2} dual-motif sequences when required strictly downstream of the plug; under a stricter TESK-specific \texttt{R.\{1,3\}RSLP} sensitivity filter, 14-3-3 prevalence is 160/496 (32.3\%) in \gene{TESK1}, 598/697 (85.8\%) in \gene{TESK2}, 1/625 (0.2\%) in \gene{LIMK1}, 0/1,039 (0.0\%) in \gene{LIMK2}, and 1/67 (1.5\%) in \texttt{INV\_TESK}.\par}
 }
 
 \vspace{4pt}
@@ -224,7 +224,7 @@ Gene (pLI / oe\_lof) & Region (Span) & $L$ & Mis & Syn & Mis/Syn & 0-Mis Frac & 
 {\scriptsize\setlength{\tabcolsep}{4.0pt}\renewcommand{\arraystretch}{1.12}
 \begin{longtable}{@{}llllll@{}}
 \toprule
-\multicolumn{6}{@{}l}{\textbf{S4b. Two-Sided Ensembl VEP Deleteriousness ($n = 176$ \gene{TESK1}, $n = 198$ \gene{TESK2} variants) \& TCGA Somatic Hits}} \\
+\multicolumn{6}{@{}l}{\textbf{S4b. Two-Sided Ensembl VEP Deleteriousness (Plug vs Pre-14-3-3 Flank: $19$ vs $127$ \gene{TESK1}, $14$ vs $158$ \gene{TESK2}; Swept $n = 176, 198$) \& TCGA Somatic Hits}} \\
 \midrule
 Gene & REVEL Plug vs Flank & CADD Plug vs Flank & TCGA Total & Somatic Variants Inside Plug & C-Terminal Truncations (Plug / 14-3-3) \\
 \midrule

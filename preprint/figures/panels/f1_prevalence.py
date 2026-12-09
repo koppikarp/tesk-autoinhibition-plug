@@ -1,4 +1,4 @@
-"""Figure 1, Panel C: Prevalence of V[NS]P[FY] plug and 14-3-3 motif across 2,924 homologs."""
+"""Figure 1, Panel C: Prevalence of bipartite plug and 14-3-3 motif across 2,924 homologs."""
 import json
 import numpy as np
 from style import PAL, RES_DIR
@@ -17,16 +17,16 @@ def draw(fig):
 
     x = np.arange(len(keys))
     w = 0.25
-    ax.bar(x - w, vnp, w, color=PAL["red"], edgecolor=PAL["ink"], lw=0.45, label=r"V[NS]P[FY] plug")
+    ax.bar(x - w, vnp, w, color=PAL["red"], edgecolor=PAL["ink"], lw=0.45, label="Bipartite plug")
     ax.bar(x, s14, w, color=PAL["green"], edgecolor=PAL["ink"], lw=0.45, label=r"14-3-3 RxxSxP")
     ax.bar(x + w, both, w, color=PAL["blue"], edgecolor=PAL["ink"], lw=0.45, label="Both motifs")
 
     for i, val in enumerate(vnp):
-        dx = -0.05 if i == 1 else 0.0
+        dx = 0.0
         ax.text(x[i] - w + dx, val + 1.8, f"{val:.0f}%", ha="center", va="bottom", fontsize=5.8, color=PAL["ink"])
     for i, val in enumerate(both):
         if val > 0:
-            dx = 0.09 if i in (0, 1, 4) else 0.0
+            dx = 0.09 if i in (0, 1) else 0.0
             ax.text(x[i] + w + dx, val + 1.8, f"{val:.0f}%", ha="center", va="bottom", fontsize=5.8, color=PAL["ink"])
 
     ax.set_xticks(x)
