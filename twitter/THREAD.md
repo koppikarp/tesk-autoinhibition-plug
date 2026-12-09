@@ -10,7 +10,7 @@ All tweets verified **<= 280 characters** (accounting for X/Twitter's 23-charact
 ---
 
 ### Tweet 2 *(Attach: `twitter/tweet_fig1_evolution_and_clash.png`)*
-> 25 yrs ago, Toshima et al. showed cutting TESK2's tail spikes activity ~10x, and an inhibitory clamp protein (14-3-3β) binds nearby. Without a structure, nobody knew why. Across 2,924 orthologs, this plug evolved >550 Myr ago before 14-3-3β—absent in sister LIMK1/2.
+> 25 yrs ago, Toshima et al. showed cutting TESK2's tail spikes activity ~10x, and an inhibitory clamp protein (14-3-3β) binds nearby. Without a structure, nobody knew why. Across 2,924 homologs, this plug evolved >550 Myr ago before 14-3-3β—absent in sister LIMK1/2.
 
 ---
 

@@ -1,7 +1,7 @@
 cff-version: 1.2.0
 message: "If you use this preprint, verified datasets, figure scripts, or MD analysis pipeline, please cite this work."
 type: dataset
-title: "A Conserved >550-Myr C-Terminal Pseudosubstrate Plug Autoinhibits Human TESK1 and TESK2 Kinases Ahead of 14-3-3beta Regulation"
+title: "A Conserved >550-Myr C-Terminal Pseudosubstrate Plug Autoinhibits Human TESK1 and TESK2 Upstream of the 14-3-3beta Switch"
 authors:
   - family-names: Koppikar
     given-names: Pratik
