@@ -8,9 +8,9 @@ def draw(fig):
     ax = fig.add_subplot(111)
 
     ax.axvspan(-9.5, 9.5, color=PAL["red_lt"], zorder=0)
-    ax.axvspan(44, 58, color=PAL["green_lt"], zorder=0)
+    ax.axvspan(44, 66, color=PAL["green_lt"], zorder=0)
     ax.axvline(44, color=PAL["green"], lw=0.6, ls="--", zorder=1)
-    ax.text(51, 39.0, "14-3-3\n(excl.)", ha="center", va="top", fontsize=5.8, color=PAL["ink"], zorder=3)
+    ax.text(55, 40.8, "14-3-3 &\ntail (excl.)", ha="center", va="top", fontsize=5.6, color=PAL["ink"], zorder=3)
     ax.axhline(20, color=PAL["gray"], ls="--", lw=0.8, zorder=1)
 
     for gene, prng, col in [("TESK1", (378, 396), PAL["blue"]), ("TESK2", (399, 417), PAL["orange"])]:
@@ -21,9 +21,9 @@ def draw(fig):
         lbl = f"{gene} ($p = {vep[gene]['p_cadd']:.1e}$)"
         ax.scatter(xs, ys, s=11, color=col, alpha=0.72, edgecolors="none", label=lbl, zorder=2)
 
-    ax.set_xlim(-60, 66)
-    ax.set_ylim(0, 40)
+    ax.set_xlim(-90, 66)
+    ax.set_ylim(0, 42)
     ax.set_xlabel("Residue offset from plug center (aa)", fontsize=7.5)
     ax.set_ylabel("CADD Phred score", fontsize=7.5)
     ax.set_title("VEP CADD Phred peak over plug core", fontsize=8.0, fontweight="bold", pad=5)
-    ax.legend(loc="lower left", frameon=False, fontsize=6.6, markerscale=1.2)
+    ax.legend(loc="upper left", frameon=False, fontsize=6.6, markerscale=1.2)
